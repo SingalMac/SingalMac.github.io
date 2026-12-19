@@ -1,0 +1,90 @@
+/* Wonderdogs home gym: mint uniforms, coral whistles, cream flip cards. */
+body:not(.manager-open){background:#305f58}
+body:not(.manager-open)>header{background:#315e55;border-bottom-color:#87b4a0;box-shadow:none}
+#matchView .scoreboard{background:#f8efd8;color:#294c3b;border-bottom:3px solid #bcad82;box-shadow:inset 0 3px #fff8e5;overflow:visible;z-index:2}
+#matchView .team-name{color:#294c3b;font-weight:900}#matchView .team-name small{color:#526d56}
+#matchView .scores{gap:10px;perspective:500px;align-items:center}
+#matchView .scores>span{font-size:19px;color:#8c8f75}
+#matchView .scores strong{position:relative;display:inline-flex;justify-content:center;align-items:center;min-width:48px;height:47px;padding:0 7px;box-sizing:border-box;border-radius:7px;background:linear-gradient(#315e4b 49%,#234b39 50%);border:1px solid #173f2d;color:#fff7df;text-shadow:0 2px #153c2a;font-size:36px;line-height:1;box-shadow:0 3px #b4aa85,inset 0 1px #ffffff35;transform-origin:50% 47%}
+#matchView .scores strong:after{content:'';position:absolute;top:48%;left:-2px;right:-2px;height:2px;background:#153b2b66;pointer-events:none}
+#matchView #themScore{background:linear-gradient(#bd715b 49%,#a45948 50%);border-color:#934c3e;text-shadow:0 2px #773b33}
+#matchView .scores strong.score-pop{animation:gym-score-flip .45s ease-out}
+#matchView #setLabel{color:#52664c;font-size:12px;font-weight:700;letter-spacing:0}
+#matchView .serve-dot{color:#a34d31;text-shadow:none}
+#matchView .badge.blue{background:#e6a088;color:#6d3f36;border:2px solid #fff2d5;border-radius:10px;box-shadow:0 2px #ba7966}
+#matchView .match-main{flex-direction:column;background:#92c7b4}
+#matchView .match-main>.arena{width:100%;flex:1;min-height:0;background:#a5cbb0}
+#matchView .match-stat-panel{width:100%;height:52px;flex:0 0 52px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:5px 18px;border:0;border-top:2px solid #cad5b3;background:#e9efda;overflow:hidden}
+#matchView .match-stat-heading{display:flex;gap:6px;flex:0 0 auto;margin:0;height:auto}
+#matchView .match-stat-heading button{background:#fff9e6;color:#315b43;border:1px solid #9eb68d;border-radius:9px;padding:5px 9px;min-height:33px;font-size:12px;white-space:nowrap}
+#matchView .match-stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;flex:1;margin:0;min-width:0}
+#matchView .match-stat-metric{display:flex;flex-direction:row;justify-content:center;align-items:baseline;gap:8px;background:transparent;border:0;border-left:1px solid #b3c5a4;border-radius:0;padding:0 4px;box-shadow:none;min-height:32px}
+#matchView .match-stat-metric>span{font-size:12px;color:#466147;white-space:nowrap}
+#matchView .match-stat-metric strong{color:#284e36;font-size:21px;line-height:1.2;letter-spacing:-.4px}
+#matchView .match-stat-metric strong small{color:#466147;font-size:12px}
+#matchView .match-stat-metric em,#matchView .match-stat-extra{display:none}
+#matchView .match-stat-metric:hover:not(:disabled){background:#d8e6c6;border-radius:7px}
+#matchView .arena-top .broadcast,#matchView .morale-hud,#matchView #speedBtn{background:#fff4dbea;color:#31533e;border:1px solid #8aab8b;box-shadow:0 2px #46775c33;border-radius:9px}
+#matchView .broadcast i{background:#f1b266;box-shadow:none}
+#matchView .rally-badge,#matchView .rotation-label{color:#335b49;text-shadow:0 1px #fff7d666}
+#matchView .command-panel{background:#d6e5c9;background-image:repeating-linear-gradient(90deg,transparent,transparent 16px,#759c6d09 16px,#759c6d09 17px);border-top:3px solid #7e9e7e;box-shadow:inset 0 2px #f7f1d9;color:#2c503c}
+#matchView .command-panel #coach .coach-speech{background:#fff8e5;border:2px solid #bcab80;border-bottom:4px solid #b5a37b;border-radius:14px 14px 14px 3px;box-shadow:none!important}
+#matchView .command-panel #coach .coach-speech b{color:#294c37}
+#matchView .command-panel #coach .coach-speech span{color:#5d694c}
+#matchView .command-panel #coach[data-pose="cheer"] .coach-figure,#matchView .command-panel #coach[data-pose="proud"] .coach-figure{animation:coach-yay .65s ease-out}
+#matchView .command-panel #coach[data-pose="angry"] .coach-figure,#matchView .command-panel #coach[data-pose="shout"] .coach-figure{animation:coach-call .4s ease-out}
+#matchView .command-panel #coach #coachSkill{background:#3a6c4d;color:#fff8db;border:1px solid #264a33;border-bottom:3px solid #264a33;border-radius:10px;box-shadow:inset 0 1px #b2d5a755}
+#matchView .command-panel #coach #coachSelect{background:#be7152;color:#fff8e5;border:1px solid #985139;border-bottom:3px solid #874730;border-radius:10px;box-shadow:inset 0 1px #f8c29a}
+#matchView .command-panel #coach #coachSelect.selecting{background:#954c34;outline:2px solid #fff2b8;animation:call-ready .7s ease-in-out infinite alternate}
+#matchView .command-panel #coach button:disabled{opacity:1;filter:saturate(.35)}
+#matchView .command-panel #coach #coachSkill small,#matchView .command-panel #coach #coachSelect small{color:#fff8e5}
+#matchView .call-window-heading{color:#385c43}#matchView .call-window-heading span{color:#385c43}
+#matchView .call-window-track,#matchView .idle-strip{background:#a3b88f}
+#matchView .call-window-track i{background:#dd795a;box-shadow:none}#matchView .command-panel[data-command="defense"] .call-window-track i{background:#4c8eb3}
+#matchView .idle-strip i{background:#88a67f}
+#matchView .command-panel .touch-tactic{background:#f0a182;color:#582c21;border:2px solid #c47a5d;border-bottom:5px solid #ae634a;border-radius:13px;box-shadow:inset 0 2px #ffd6b1,0 2px #aebd9744;transition:transform .09s,background-color .09s}
+#matchView .command-panel[data-command="defense"] .touch-tactic{background:#aed7e8;color:#254b63;border-color:#689bb8;border-bottom-color:#4b789a;box-shadow:inset 0 2px #d2eff5,0 2px #aebd9744}
+#matchView .command-panel .touch-tactic b{color:inherit;font-size:17px;font-weight:900;text-shadow:none}
+#matchView .command-panel .touch-tactic:hover:not(:disabled){background:#ffc1a0;color:#582c21}
+#matchView .command-panel[data-command="defense"] .touch-tactic:hover:not(:disabled){background:#ccecf5;color:#254b63}
+#matchView .command-panel .touch-tactic.selected{background:#fff1bd!important;color:#4a4931!important;border-color:#7c8856!important;border-bottom-color:#67703d!important;box-shadow:inset 0 0 0 2px #fff9dd,0 2px #c1bb84}
+#matchView .command-panel .touch-tactic:active:not(:disabled),#matchView .command-panel .touch-tactic.touch-pressed{transform:translateY(3px);box-shadow:inset 0 2px #82564022;border-bottom-width:2px}
+#matchView .command-panel .touch-tactic:disabled{background:#d8d8c4;color:#5d6851;border-color:#a7b194;box-shadow:none;opacity:1}
+#matchView .block-location i{background:#3d6c8b!important;border-color:#cde6ee!important;border-radius:5px 5px 2px 2px}
+#matchView .touch-toolbar button,#matchView .desk-actions button{background:#f5f2d9;color:#3e5b40;border:1px solid #92aa82;border-bottom:3px solid #8fa37c;border-radius:8px}
+#matchView .zone-board{background:#86b8a0;border:2px solid #537b60;border-radius:12px;padding:6px;gap:5px;box-shadow:inset 0 2px #bfdab4}
+#matchView .zone-board button{background:#f2edce;color:#31543b;border:1px solid #d8d5b0;border-bottom:4px solid #a8b082;border-radius:8px;font-size:23px;text-shadow:none}
+#matchView .zone-board button:hover{background:#fff8dd}#matchView .zone-board button:active{transform:translateY(2px);border-bottom-width:2px}
+#matchView .read-meter{background:#c4d9b6;border-color:#91aa7e;border-radius:12px}#matchView .read-caption,#matchView .lane-bars b{color:#365637}#matchView .lane-bars i{background:#669771;border-top-color:#416b45}
+#matchView .desk-actions>span{color:#3b5c40}
+#matchView .preparation-signal{background:#b9d9e4;color:#335b71;border-radius:7px}#matchView .preparation-signal[data-kind="attack"]{background:#ecc4a5;color:#854d32}
+#matchView .preparation-signal strong{text-shadow:none;font-size:26px;letter-spacing:0}
+#matchView .match-format{color:#3a5b3f}#matchView .lobby-controls #startMatch{background:#f1bb79;color:#513f27;border:2px solid #b99156;border-bottom:5px solid #a07d48;border-radius:13px;box-shadow:inset 0 2px #ffe3a6;font-weight:900}
+#matchView .point-flash{left:auto;right:15px;top:18%;bottom:auto;transform:rotate(-7deg) scale(.7);background:#38664bea;border:3px solid #fff1c4;border-radius:15px;padding:10px 19px;font-size:clamp(20px,3vw,34px);line-height:1.2;text-shadow:0 2px #1d4734;box-shadow:0 4px #31533a44;pointer-events:none}
+#matchView .point-flash.show{transform:rotate(-7deg) scale(1);animation:stamp-yay .35s ease-out}
+#matchView .pause-overlay{background:#224a432b;backdrop-filter:none}#matchView .pause-overlay b{color:#fff7d9;text-shadow:0 3px #3d5d43;font-size:27px}
+#matchView .pause-overlay button{background:#fff0bd;color:#35533b;border:2px solid #9e9a6c;border-bottom:4px solid #7a8156;border-radius:13px}
+#matchView button:focus-visible{outline:3px solid #9c421f;outline-offset:2px}
+#matchView .shout-prompt{background:#fff0ca;color:#603d29;border:2px solid #bd875a;border-radius:13px;box-shadow:0 3px #89694333}#matchView .shout-prompt button{background:#d79b68;color:#523b2a;border-radius:8px}
+#matchView .shout-player{border:3px dashed #fff2bd;background:#fff3bc25;box-shadow:0 0 0 4px #b8773a50}#matchView .shout-player span{background:#fff1bd;color:#603d29;border:2px solid #b7804b;border-radius:9px}
+@keyframes gym-score-flip{0%{transform:rotateX(-65deg)}55%{transform:rotateX(14deg)}100%{transform:rotateX(0)}}
+@keyframes coach-yay{0%,100%{transform:translateY(0) rotate(0)}35%{transform:translateY(-6px) rotate(-6deg)}70%{transform:translateY(-2px) rotate(5deg)}}
+@keyframes coach-call{0%,100%{transform:rotate(0)}30%{transform:rotate(-7deg)}70%{transform:rotate(7deg)}}
+@keyframes stamp-yay{0%{transform:rotate(-12deg) scale(.6);opacity:0}60%{transform:rotate(-5deg) scale(1.08)}100%{transform:rotate(-7deg) scale(1);opacity:1}}
+@keyframes call-ready{from{outline-offset:0}to{outline-offset:3px}}
+@media(max-width:760px){#matchView .scores strong{height:34px;min-width:36px;font-size:27px;border-radius:6px}#matchView .scores{gap:6px}#matchView #setLabel{font-size:10px}#matchView .team-name{font-size:14px}#matchView .match-stat-panel{height:48px;flex-basis:48px;padding:4px 7px;gap:3px}#matchView .match-stat-heading{gap:3px}#matchView .match-stat-heading button{font-size:10px;padding:3px;min-height:30px;border-radius:6px}#matchView .match-stat-heading #openMatchStats{font-size:0;width:25px}#matchView .match-stat-heading #openMatchStats:after{content:'＋';font-size:18px}#matchView .match-stat-grid{gap:0}#matchView .match-stat-metric{flex-direction:column;align-items:center;justify-content:center;gap:0;padding:0 2px}#matchView .match-stat-metric>span{font-size:10px;line-height:1.2}#matchView .match-stat-metric strong{font-size:17px}#matchView .match-stat-metric strong small{font-size:10px}#matchView .command-panel .touch-tactic b{font-size:15px}#matchView .preparation-signal strong{font-size:22px}#matchView .point-flash{right:9px;padding:7px 11px;border-width:2px}#matchView .zone-board button{font-size:20px}}
+@media(max-height:500px) and (min-width:600px){#matchView .scores strong{height:27px;min-width:32px;font-size:23px}#matchView .score-center{display:flex;align-items:center;gap:13px}#matchView #setLabel{font-size:11px}#matchView .match-stat-panel{height:43px;flex-basis:43px;padding:3px 6px;gap:4px}#matchView .match-stat-heading button{font-size:10px;padding:3px;min-height:28px}#matchView .match-stat-grid{gap:0}#matchView .match-stat-metric{flex-direction:column;align-items:center;gap:0;border:0}#matchView .match-stat-metric>span{font-size:10px}#matchView .match-stat-metric strong{font-size:16px}#matchView .match-stat-metric strong small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#matchView .scores strong.score-pop,#matchView .coach-figure,#matchView .point-flash.show,#matchView #coachSelect.selecting{animation:none!important}#matchView button{transition:none!important}}
+/* Flip cards and the set label must fit inside the scoreboard, not the court. */
+#matchView .scoreboard{height:64px;min-height:64px;flex:0 0 64px}
+#matchView .score-center{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;line-height:1}
+#matchView .scores{line-height:1;margin:0}#matchView .scores strong{height:39px;font-size:32px}#matchView #setLabel{display:block;margin:0;line-height:1.1}
+#matchView .scoreboard:has(#usScore.score-pop) .team-name:not(.away) .badge{animation:coach-yay .55s ease-out}
+@media(max-width:760px){#matchView .scoreboard{height:54px;min-height:54px;flex-basis:54px}#matchView .scores strong{height:32px;font-size:26px}}
+@media(max-height:500px) and (min-width:600px){#matchView .scoreboard{height:40px;min-height:40px;flex-basis:40px}#matchView .score-center{flex-direction:row;gap:12px}#matchView .scores strong{height:27px;font-size:23px}}
+@media(prefers-reduced-motion:reduce){#matchView .scoreboard .badge{animation:none!important}}
+#matchView .preparation-signal{background:#b9d9e4!important;color:#335b71}
+#matchView .preparation-signal[data-kind="attack"]{background:#ecc4a5!important;color:#754025}
+/* Opening titles sit on a readable card rather than pale court lettering. */
+#matchView .court-call:not(.compact){background:#fff6dfed;color:#294b36;border:2px solid #a8a178;border-bottom:4px solid #8c956e;border-radius:15px;padding:12px 16px;left:50%;right:auto;width:max-content;max-width:85%;box-sizing:border-box;transform:translateX(-50%);text-shadow:none}
+#matchView .court-call>span,#matchView .court-call h2,#matchView .court-call p{color:#294b36;text-shadow:none}

@@ -1,0 +1,23 @@
+body.soft-arena .school-link,#modal .school-link{background:linear-gradient(115deg,#133b52,#13665e);color:white;display:flex;width:100%;justify-content:space-between;align-items:center;padding:13px 15px;margin:4px 0 12px;border:0;border-radius:15px;text-align:left;line-height:1.5;font-size:12px;box-shadow:0 3px #0b3446}
+.school-link span:last-child{text-align:right;color:#ffdc82;font-size:16px;font-weight:800}
+.school-link b,.school-link small{display:block;font-size:16px;color:white}
+.school-link small{font-size:11px;color:#cceee8}
+#modal .school-room{color:#19394b;text-align:left;line-height:1.5;word-break:keep-all}
+#modal .school-room header{position:static;display:block;width:auto;height:auto;padding:16px;background:linear-gradient(120deg,#103447,#14665e);color:#a4ffdc;border-radius:15px}
+#modal .school-room h2{color:white;margin:2px 0;font-size:23px}
+#modal .school-room h3{margin:16px 0 6px;font-size:17px}
+#modal .school-room p,.school-talent{font-size:13px;line-height:1.55;color:#436174;margin:6px 0 10px}
+#modal .school-room nav,.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#modal .school-room nav{grid-template-columns:repeat(4,minmax(0,1fr));margin:10px 0}
+#modal .school-room button,#modal .school-room select{background:#e3eef1;color:#183a4a;padding:9px 4px;min-height:42px;height:auto;border:1px solid #c0d4db;border-radius:10px;box-shadow:none;font-size:13px;line-height:1.5;font-weight:750;width:100%}
+#modal .school-room button.chosen,#modal .school-room button[data-op=enroll]{background:#10675e;color:white;border-color:#10675e}
+#modal .school-room button:disabled{opacity:.55}
+#modal .school-room button small,#modal .school-room article b{display:block}
+#modal .school-room button small{font-size:12px;margin-top:4px}
+#modal .school-room button i{display:block;margin:0 auto 6px;width:44px;height:39px;clip-path:polygon(29% 0,44% 12%,56% 12%,71% 0,100% 24%,85% 46%,76% 39%,76% 100%,24% 100%,24% 39%,15% 46%,0 24%)}
+#modal .school-room article,#modal .school-room button[data-op^="pick"]{padding:12px;margin:7px 0;border-radius:12px;text-align:left}
+#modal .school-room article{background:#fff;border:1px solid #d5e4e6}
+#modal .school-room .school-person{display:grid;grid-template-columns:68px 1fr;align-items:center;gap:10px;margin:12px 0}
+#modal .school-room img.ux-portrait{position:static;width:68px;height:84px;object-fit:contain;transform:none}
+#modal .school-room details{font-size:13px}
+#modal .school-room [role=status],.school-talent{background:#d0f6eb;color:#15594c;border-radius:9px;padding:9px}

@@ -1,0 +1,173 @@
+/* v62. Soft molded panels: one top light, visible lower edges, readable blue ink. */
+:root{--sa-ink:#354f63;--sa-muted:#637f90;--sa-edge:#a9bfc9;--sa-gold:#f3d47b;--sa-gold-edge:#c5a855;--sa-panel:linear-gradient(160deg,#fffefa,#edf4f8);--sa-button:linear-gradient(#ffffff,#edf4f8);--sa-lift:inset 0 2px 0 #fff,0 4px 0 #bccdd5,0 7px 14px #3b617315;--sa-soft:inset 0 2px 1px #ffffffde,0 4px 0 #b6cbd1,0 8px 20px #436a7d16;--bg:#edf3f5;--text:#354f63;--muted:#637f90;--lime:#f3d47b;--line:#b4c9d1}
+body.soft-arena{background:linear-gradient(135deg,#fff9ec,#edf4f6 55%,#deedf0);color:#354f63;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans KR',sans-serif}
+body.soft-arena button{font-family:inherit;transition:transform .1s,box-shadow .1s,filter .12s;text-shadow:none}
+body.soft-arena button:focus-visible,body.soft-arena select:focus-visible{outline:3px solid #567f9c;outline-offset:3px}
+body.soft-arena button:active:not(:disabled){transform:translateY(2px)}
+body.soft-arena:not(.manager-open)>header{background:linear-gradient(110deg,#fff8e9,#eaf2f7);border:0;border-bottom:1px solid #fff;box-shadow:0 3px 10px #496f7c15;color:#354f63}
+.soft-arena .brand{color:#354f63}.soft-arena .brand small{color:#658093}.soft-arena .brand-mark{color:#405d72}
+.soft-arena>header .tab{border-radius:16px;border:1px solid #c8d6dd;background:var(--sa-button);box-shadow:inset 0 2px #fff,0 3px #b3c7d1;color:#526e81;padding:8px 13px;align-self:center;height:auto;min-height:35px}
+.soft-arena>header .tab.active{background:linear-gradient(#fff0b9,#f2d079);color:#405c6c;border-color:#dfc47a;box-shadow:inset 0 2px #fff6d7,0 3px #bca259}
+.soft-arena>header .tab span{background:#dce8ef;color:#486378;border-radius:8px}.soft-arena>header .header-tools button{background:var(--sa-button);color:#486378;border:1px solid #c0d0d8;border-radius:14px;box-shadow:inset 0 2px #fff,0 3px #aabec9}
+/* Management shell: keep the usable layout, replace the pixel skin completely. */
+.soft-arena .sim-shell.ux-shell{background:transparent;color:var(--sa-ink)}
+.soft-arena .sim-shell.ux-shell>.ux-club-header{background:linear-gradient(110deg,#fff8e9,#eaf2f7);border:0;border-bottom:1px solid #fff;box-shadow:0 3px 12px #4d71811a;z-index:2}
+.soft-arena .ux-club-header h1{color:#354f63;font-size:24px;font-weight:900}.soft-arena .ux-club-header small{color:#647f90}
+.soft-arena .ux-club-header button{background:var(--sa-button);color:#4b6a7e;border:1px solid #c5d5dd;border-radius:15px!important;box-shadow:inset 0 2px #fff,0 3px #b1c5ce}
+.soft-arena .ux-shell .sim-workspace{background:linear-gradient(145deg,#fff9ed,#edf4f6 52%,#deedf0)}
+.soft-arena .sim-shell.ux-shell .ux-bottom-nav{background:#f4f8f9;border:0;border-right:1px solid #ccdce1;box-shadow:inset 0 1px #fff}
+.soft-arena .sim-shell.ux-shell .ux-bottom-nav button{border:1px solid transparent;border-radius:17px!important;background:transparent;box-shadow:none;color:#678493}
+.soft-arena .sim-shell.ux-shell .ux-bottom-nav button.active{background:linear-gradient(#fff3c5,#f4d985)!important;color:#405b6d!important;border:1px solid #e1cd8e;box-shadow:inset 0 2px #fff9e5,0 3px #c1ad70}
+.soft-arena .ux-bottom-nav button i,.soft-arena .ux-notify{background:#ce8265;border-radius:50%;box-shadow:0 1px 2px #94725633}
+.soft-arena .ux-shell .sim-page button,.soft-arena .ux-shell select{border-radius:14px;}
+.soft-arena .ux-section-label,.soft-arena .ux-section-label>b{color:#405f73}.soft-arena .ux-section-label>span{color:#68818e}
+.soft-arena .ux-section-label button{background:var(--sa-button);border:1px solid #b8cbd4;color:#486c82;border-radius:13px;box-shadow:inset 0 2px #fff,0 3px #b7cbd4}
+.soft-arena .ux-coach-banner{background:linear-gradient(115deg,#fffcf2,#edf5f8);border:2px solid #fff;border-radius:21px;color:#385c73;box-shadow:var(--sa-soft)}
+.soft-arena .ux-coach-banner h2{color:#38566a;font-weight:900}.soft-arena .ux-coach-banner small{color:#6b8390}.soft-arena .ux-team-mark{color:#6c8c9c;opacity:.055}
+.soft-arena .ux-next-match{border:3px solid #fff;border-radius:24px;background:linear-gradient(145deg,#52768a,#3b5c72);color:#fff;box-shadow:inset 0 2px #95b0be,0 5px 0 #acc3cb,0 9px 20px #4c6b7b20;padding-top:4px}
+.soft-arena .ux-next-match .ux-section-label>b{color:#eef6fa}.soft-arena .ux-next-match .ux-section-label>span{color:#dcebf1}
+.soft-arena .ux-match-pair>div>b{color:#fffdf3;text-shadow:0 1px #2d4d6155}.soft-arena .ux-match-pair>strong{color:#ffe9a5;font-size:22px}.soft-arena .ux-match-tag{color:#e0edf1}.soft-arena .ux-match-tag span+span{border-color:#9ab1bb}
+.soft-arena .ux-crest{background:linear-gradient(#7aa999,#4c8276);border:2px solid #d8ece2;color:#fff8d7;border-radius:13px 13px 18px 18px;box-shadow:inset 0 2px #d5eadd66,0 3px #2c5268}
+.soft-arena .ux-crest.away{background:linear-gradient(#8ba8bf,#637e99);border-color:#dbe9f2;color:#fff;box-shadow:inset 0 2px #ffffff66,0 3px #294d64}
+.soft-arena .ux-shell .ux-main-action,.soft-arena #modal .ux-main-action{background:linear-gradient(#fff0b6,#efd17b)!important;border:1px solid #d5bc75;border-bottom:3px solid #c5a65f;color:#3d596c!important;border-radius:17px!important;box-shadow:inset 0 2px #fff8db,0 4px 0 #bba262,0 6px 12px #4264781a;font-weight:900}
+.soft-arena .ux-shell .ux-main-action:hover:not(:disabled),.soft-arena #modal .ux-main-action:hover:not(:disabled){background:linear-gradient(#fff6cd,#f7da8b)!important;color:#354f63!important}
+.soft-arena .ux-shell .ux-main-action:active:not(:disabled),.soft-arena #modal .ux-main-action:active:not(:disabled){transform:translateY(3px);box-shadow:inset 0 2px #fff8db,0 1px #bba262}
+.soft-arena .ux-shell .ux-main-action:disabled{background:linear-gradient(#e7eef0,#d5e0e5)!important;color:#657e8c!important;border-color:#bdced5;box-shadow:inset 0 2px #f6fafb,0 3px #acbfc8;opacity:1}
+.soft-arena .ux-club-pulse{margin-top:14px;padding:13px 0;border:1px solid #d1dee2;border-radius:17px;background:#ffffff9e;box-shadow:inset 0 2px #fff,0 2px 4px #5273810c}
+.soft-arena .ux-club-pulse>div{border-color:#d1dee2}.soft-arena .ux-club-pulse small{color:#6a8491}.soft-arena .ux-club-pulse b{color:#456a7f;font-weight:900;font-family:inherit}
+.soft-arena .ux-shell .ux-shortcuts button{background:var(--sa-panel);color:#496b80;border:1px solid #c0d3db;border-radius:18px;box-shadow:var(--sa-lift)}
+.soft-arena .ux-shortcuts span{color:#6a8290}.soft-arena .ux-lineup-strip{gap:7px;padding-bottom:5px}
+.soft-arena .ux-shell .ux-lineup-strip button,.soft-arena .ux-shell .ux-lineup-strip button:hover{background:linear-gradient(#fffef9,#e4eef3)!important;color:#45667b;border:1px solid #c4d4dc;border-radius:15px;box-shadow:inset 0 2px #fff,0 3px #b4cad3}
+.soft-arena .ux-lineup-strip b{color:#45667b}.soft-arena .ux-lineup-strip small{color:#688392}.soft-arena .ux-journey button{color:#617f91}
+/* Cards have a recessed portrait cradle, with numbers aligned on a clean face. */
+.soft-arena .ux-shell .ux-player-card{background:linear-gradient(145deg,#fffefb,#eef5f8);border:1px solid #bdd1dc;border-radius:19px;box-shadow:var(--sa-lift);color:#3e5f75;margin-bottom:4px;padding:9px 10px 9px 4px;gap:8px;}
+.soft-arena .ux-shell .ux-player-card:hover:not(:disabled){background:linear-gradient(145deg,#fffefb,#e6f1f7);border-color:#8eafc0}
+.soft-arena .ux-shell .ux-player-art{background:linear-gradient(#d3e3ec,#ebf2f4);border:1px solid #c3d4df;border-radius:16px;box-shadow:inset 0 2px 4px #688a9c20,inset 0 -2px #fff;width:43%;padding:3px}
+.soft-arena .ux-player-art>small{background:#f7fbfc;color:#5f7e91;border:1px solid #c9dae2;border-radius:7px;left:5px;bottom:4px}
+.soft-arena .ux-player-copy>b{color:#3d5c70;font-weight:900}.soft-arena .ux-player-role{color:#56798f}.soft-arena .ux-player-role>small{color:#6f8794}
+.soft-arena .ux-state{background:#e6f0f2;color:#4e7480;border:1px solid #c5dce0;border-radius:8px;font-weight:700;box-shadow:inset 0 1px #fff}
+.soft-arena .ux-energy{height:6px;background:#cadde3;border:1px solid #afc7d1;border-radius:6px;box-shadow:inset 0 1px 2px #6e8d9d24}
+.soft-arena .ux-energy em{background:linear-gradient(#8fc9b6,#649d8c);border-radius:5px;box-shadow:inset 0 1px #cce9dc}.soft-arena .ux-energy em.low{background:linear-gradient(#d9a38a,#bc7e67)}
+.soft-arena .ux-player-stats small{color:#698594}.soft-arena .ux-player-stats strong{color:#496f86;font-family:inherit;font-size:19px;font-weight:900}.soft-arena .ux-xp{color:#527a93;font-family:inherit;font-weight:900}.soft-arena .ux-card-action{color:#6b8592}
+.soft-arena .ux-shell .ux-player-card.can-grow{border:2px solid #d6b96b;background:linear-gradient(#fffdf2,#f5efd9);box-shadow:inset 0 2px #fff,0 4px #c6b27a,0 7px 14px #83733a16}.soft-arena .can-grow .ux-card-action{color:#826b34}
+.soft-arena .ux-segments{background:linear-gradient(#d6e4ea,#e6eef2);border:1px solid #c1d3dd;border-radius:17px;padding:4px;box-shadow:inset 0 2px 4px #6784931c}
+.soft-arena .ux-shell .ux-segments button{border-radius:13px;color:#658495;background:transparent;box-shadow:none;font-weight:800}
+.soft-arena .ux-shell .ux-segments button.selected{background:linear-gradient(#fffefa,#f4f8fa);color:#456c82;box-shadow:inset 0 2px #fff,0 3px #b9ced8,0 3px 8px #6789981c}
+.soft-arena .ux-segments i{background:#e8ce88;color:#5c5b45;border-radius:10px;box-shadow:inset 0 1px #fff2c9}
+.soft-arena .ux-shell .ux-filter-row button{background:var(--sa-button);border:1px solid #c2d5df;color:#5a7b8f;border-radius:13px;box-shadow:inset 0 2px #fff,0 2px #becfd8}
+.soft-arena .ux-shell .ux-filter-row button.selected{background:linear-gradient(#769aaf,#577d94);border-color:#5f8299;color:#fff;box-shadow:inset 0 2px #a6c1d0,0 2px #3e6077}
+/* Lineup: raised player tiles inside a court, with a separate fixed action row. */
+.soft-arena .vb-lineup-top h2{color:#3d5d72}.soft-arena .vb-lineup-top small{color:#77909d;letter-spacing:1px}.soft-arena .sim-shell.ux-shell .vb-lineup-top button{background:var(--sa-button);border:1px solid #bdcfd9;border-radius:13px;box-shadow:var(--sa-lift);color:#56758a}
+.soft-arena .vb-team-values{border:2px solid #fff;border-radius:18px;background:linear-gradient(#64869a,#4a6c82);color:#fff;box-shadow:inset 0 2px #91aebb,0 4px #adc5d0;margin-bottom:16px}
+.soft-arena .vb-team-values>span{color:#e2eff4;border-color:#9db6c4}.soft-arena .vb-team-values b{color:#ffecb0;font-family:inherit;font-weight:900}.soft-arena .vb-team-values span:last-child b{color:#fff7da}
+.soft-arena .vb-lineup-court{border:3px solid #fff;border-radius:23px;background:linear-gradient(#91c5b5,#659e90);box-shadow:inset 0 2px #cde9d9,0 5px 0 #9dbdb9,0 8px 16px #4a7e7020;padding:10px 14px 9px;margin-bottom:17px}
+.soft-arena .vb-net{border-top:3px solid #f9f5d9;border-bottom:2px solid #edf4e6;border-radius:5px 5px 0 0;background:repeating-linear-gradient(90deg,transparent 0 15px,#e2f0e5aa 15px 16px),repeating-linear-gradient(0deg,transparent 0 5px,#e2f0e5aa 5px 6px)}
+.soft-arena .vb-net>span{background:#6da697;color:#fffbe5;border:1px solid #bbdbca;border-radius:8px;font-weight:700}
+.soft-arena .vb-court-row{gap:12px;border-color:#d3eadc99}.soft-arena .vb-row-tag{color:#f7fff7;font-weight:700;font-size:11px}
+.soft-arena .sim-shell.ux-shell .vb-court-card{background:linear-gradient(#fffef8,#e8f1ef);border:1px solid #c4d8d3;border-radius:17px;padding:7px;box-shadow:inset 0 2px #fff,0 4px 0 #4e857b,0 6px 10px #3c7b701c;color:#3c6273;overflow:visible}
+.soft-arena .sim-shell.ux-shell .vb-court-card:hover:not(:disabled){background:linear-gradient(#fffef9,#f1f7f5);border-color:#a2c7bc}
+.soft-arena .sim-shell.ux-shell .vb-court-card:active:not(:disabled){transform:translateY(3px);box-shadow:inset 0 2px #fff,0 1px #4e857b}
+.soft-arena .vb-slot-role>b{background:linear-gradient(#769aab,#587c91);color:#fff;border:1px solid #63869a;border-radius:7px;box-shadow:inset 0 1px #a7c1ca;font-size:11px}
+.soft-arena .vb-slot-role>small{color:#7e9a9d;font-size:11px}.soft-arena .vb-player-name{color:#3d5f72;font-weight:900}.soft-arena .vb-player-state{color:#5f847f;font-weight:700}.soft-arena .vb-player-state.low{color:#a86958}
+.soft-arena .vb-card-energy>small{color:#6a8d90}.soft-arena .vb-swap-mark{right:3px;bottom:3px;border-radius:6px;background:#d6e7e5;color:#638a91;box-shadow:inset 0 1px #f5fffb}
+.soft-arena .vb-lineup-court>footer{border-color:#cce8daaa;color:#f2fff7;font-weight:700;padding-top:5px}.soft-arena .vb-lineup-court>footer b{font-family:inherit;color:#fff8d7}
+.soft-arena .sim-shell.ux-shell .vb-libero-card{background:linear-gradient(#fffaf3,#f2f6f8);border:1px solid #c8d8df;border-left:4px solid #d4a480;border-radius:18px;box-shadow:var(--sa-lift);color:#45657b;margin-bottom:16px}
+.soft-arena .vb-libero-copy>b{color:#45657b;font-weight:900}.soft-arena .vb-libero-copy>small,.soft-arena .vb-libero-stat>small{color:#748d99}.soft-arena .vb-libero-stat>b{font-family:inherit;color:#4e778d;font-weight:900}
+.soft-arena .vb-libero-change{border:1px solid #c1d3dd;border-radius:11px;background:var(--sa-button);color:#668396;box-shadow:inset 0 1px #fff,0 2px #b2c8d2}
+.soft-arena .vb-empty-libero{background:#dce8ee;color:#7896a7;border:2px solid #fff;border-radius:16px}
+.soft-arena .sim-shell.ux-shell .vb-bench-grid button{background:var(--sa-panel);border:1px solid #bfd1db;border-radius:17px;box-shadow:var(--sa-lift);color:#476b80;margin-bottom:4px}.soft-arena .vb-bench-grid button i{color:#8aa8b6}.soft-arena .vb-bench-grid button>span>small{color:#6e8d9d;font-weight:700}
+.soft-arena .vb-lineup-notice{background:linear-gradient(#fff4ce,#f6e6b6);color:#7a6837;border:1px solid #e0cb8e;border-radius:12px;box-shadow:inset 0 1px #fff9e5}
+.soft-arena .vb-match-action{background:linear-gradient(#edf5f8,#e3eef2);border-top:1px solid #fff;box-shadow:0 -3px 12px #6d95a221;padding:10px 24px 15px;z-index:2}
+/* Other management pages share the same panel materials. */
+.soft-arena .ux-shell .ux-plan-list button,.soft-arena .ux-shell .ux-daily-presets button{background:var(--sa-panel);border:1px solid #bdd1dc;border-radius:19px;color:#4b6e83;box-shadow:var(--sa-lift)}
+.soft-arena .ux-shell .ux-plan-list button.selected,.soft-arena .ux-shell .ux-daily-presets button.selected{border:2px solid #d4bc78;background:linear-gradient(#fff9e9,#f3e6ba);box-shadow:inset 0 2px #fffdf4,0 4px #c7b77d}
+.soft-arena .ux-plan-list small,.soft-arena .ux-daily-presets small{color:#6c8491}.soft-arena .ux-plan-counts span{background:#e1edf2;color:#56768b;border:1px solid #c7d9e2;border-radius:10px;box-shadow:inset 0 1px #fff}
+.soft-arena .ux-details{background:#ffffffb8;border:1px solid #c4d6df;border-radius:16px;box-shadow:inset 0 2px #fff}.soft-arena .ux-details summary{color:#54768a}
+.soft-arena .ux-fixtures section,.soft-arena .ux-opponent,.soft-arena .ux-recovery-list section{background:var(--sa-panel);border:1px solid #c0d3de;border-radius:19px;box-shadow:var(--sa-lift);color:#476b81}
+.soft-arena .ux-fixture-day{color:#7e98a4}.soft-arena .ux-fixture-day b{color:#557d94}.soft-arena .ux-fixtures small{color:#6e8998}.soft-arena .ux-shell .ux-fixtures button,.soft-arena .ux-recovery-list button{background:var(--sa-button);border:1px solid #bfd1db;border-radius:12px;color:#5c7a8f;box-shadow:inset 0 1px #fff,0 3px #b2c7d2}
+.soft-arena .ux-alert{background:linear-gradient(#fff4d7,#f6e6bd)!important;border:1px solid #dfc98f;border-radius:13px;color:#7c643a!important;box-shadow:inset 0 1px #fff9e8}
+/* Dialogs: rounded molded frame; lower edge stays visible. */
+.soft-arena #modal{background:#f8fbfc;border:3px solid #fff;border-radius:24px;color:#3d5e73;box-shadow:0 6px 0 #b1c6d1,0 20px 60px #234b6555}
+.soft-arena #modal::backdrop{background:#2d536378;backdrop-filter:blur(3px)}
+.soft-arena #modal h2,.soft-arena #modal h3{color:#41657b}.soft-arena #modal p{color:#5b788b}
+.soft-arena #modal>#closeModal{background:var(--sa-button);color:#54778e;border:1px solid #bbd0dc;border-radius:15px;box-shadow:inset 0 2px #fff,0 3px #adc3ce;margin:12px;width:calc(100% - 24px)}
+.soft-arena #modal:has(.vb-picker),.soft-arena #modal:has(.vb-settings),.soft-arena #modal:has(.ux-player-profile),.soft-arena #modal:has(.ux-upgrade-confirm){background:linear-gradient(#fffefa,#edf5f8);border:3px solid #fff;border-radius:24px;box-shadow:0 6px #a8c1ce,0 22px 55px #264d6650;color:#406278}
+.soft-arena .vb-picker>header{background:linear-gradient(#7899ab,#50748c);border:0;border-bottom:3px solid #e8d595;border-radius:19px 19px 0 0;box-shadow:inset 0 2px #a5bdc9;color:#fff}
+.soft-arena .vb-picker>header>h2{color:#fff!important}.soft-arena .vb-picker>header>small{color:#edf6fa}
+.soft-arena .vb-picker>header>button{background:linear-gradient(#f5faff,#d9e7ed);color:#597b91;border:1px solid #c3d7e3;border-radius:12px;box-shadow:inset 0 1px #fff,0 3px #375f79}
+.soft-arena .vb-current-player{background:linear-gradient(#e3eef3,#f1f7f9);border:1px solid #c6d8e2;border-radius:17px;box-shadow:inset 0 2px 4px #62879b13}.soft-arena .vb-current-player b{color:#45677c}.soft-arena .vb-current-player small,.soft-arena .vb-current-player span{color:#6b8798}
+.soft-arena .vb-picker-label,.soft-arena .vb-picker-label b{color:#4c7086}.soft-arena .vb-picker-label span{color:#7993a3}
+.soft-arena .vb-candidate-list{gap:14px}.soft-arena .vb-candidate-list>button{background:var(--sa-panel);border:1px solid #bed0db;border-radius:18px;box-shadow:var(--sa-lift);color:#496c81}
+.soft-arena .vb-candidate-list>button.current{background:linear-gradient(#fff9e3,#f3e7bf);border:1px solid #ddc98b;box-shadow:inset 0 2px #fffdf4,0 4px #c4b780}
+.soft-arena .vb-candidate-list>button:hover:not(:disabled){background:linear-gradient(#fffef8,#f0f7fa);border-color:#a4bdcd}
+.soft-arena .vb-candidate-title>b{color:#45677c;font-weight:900}.soft-arena .vb-candidate-title>small{color:#668a9e}.soft-arena .vb-candidate-condition>small{color:#7894a2}
+.soft-arena .vb-candidate-stats>span{background:linear-gradient(#dfeaf0,#eff5f8);border:1px solid #c8d9e2;border-radius:9px;box-shadow:inset 0 1px 2px #7e9aa51c}.soft-arena .vb-candidate-stats b{font-family:inherit;color:#4c748c;font-weight:900}.soft-arena .vb-candidate-stats small{color:#6d8b9b}.soft-arena .vb-candidate-stats em.up{color:#3b8290}.soft-arena .vb-candidate-stats em.down{color:#ad715e}
+.soft-arena #modal .vb-picker .ux-text-action{background:#e8f0f4;color:#6b899b;border-radius:0 0 18px 18px}
+.soft-arena .ux-player-profile>header{background:linear-gradient(135deg,#e8f3f7,#d5e7ef);border-radius:18px;border-bottom:3px solid #bdd2df;box-shadow:inset 0 2px #fff}.soft-arena .ux-player-profile>header h2{color:#42657a}.soft-arena #modal #closeGrowth{background:#f6fbfd;color:#6d8c9e;border:1px solid #c5d8e1;border-radius:12px;box-shadow:0 2px #adc5d1}
+.soft-arena .ux-profile-wallet{border-color:#c9dce4}.soft-arena .ux-profile-wallet b{color:#50788f}.soft-arena .ux-profile-wallet>span{color:#7291a0}
+.soft-arena #modal .ux-growth-row{background:var(--sa-panel);border:1px solid #bdd2dd;border-radius:15px;color:#486f84;box-shadow:var(--sa-lift)}
+.soft-arena #modal .ux-growth-row:disabled{background:linear-gradient(#e8eff2,#dfe8ed);color:#738b9a;border-color:#c5d5dd;box-shadow:inset 0 2px #f9fcfd,0 2px #bdcfd8}
+.soft-arena .ux-growth-row i{background:#cadfe5;border:1px solid #b0ccd7;border-radius:5px}.soft-arena .ux-growth-row em{background:#81b4a8}.soft-arena .ux-growth-row u{background:#e0be69}.soft-arena .ux-growth-row>strong{font-family:inherit;color:#567b90}.soft-arena .ux-growth-row>strong>small,.soft-arena .ux-growth-cost small{color:#9a803d}
+.soft-arena .ux-growth-result{background:#fff0c8;color:#7d6b3b;border:1px solid #e5d198;border-radius:13px;box-shadow:inset 0 1px #fff8e4}
+.soft-arena .ux-confirm-portrait{background:linear-gradient(#d7e8ef,#edf6f9);border:2px solid #fff;border-radius:20px;box-shadow:inset 0 2px 4px #6c91a71a,0 3px #b4cdd7}.soft-arena .ux-big-stat strong{color:#4a8199;font-family:inherit}.soft-arena .ux-spend{background:#e2edf2;border:1px solid #c6d9e2;border-radius:14px}.soft-arena .ux-spend b{color:#a57d4d}
+.soft-arena .vb-settings>header{background:none;box-shadow:none;border-color:#d1e1e7}.soft-arena .vb-settings>header small{color:#7a98a8}.soft-arena .vb-setting-rows>button{background:var(--sa-panel);border:1px solid #c3d7e0;border-radius:16px;box-shadow:var(--sa-lift);color:#4b7188}.soft-arena .vb-setting-rows small{color:#72909e}.soft-arena .vb-setting-rows i{border-radius:12px;background:#d8e6ed;color:#7290a1;box-shadow:inset 0 2px #eff7fb}.soft-arena .vb-setting-rows [aria-pressed=true] i{background:linear-gradient(#fff0b6,#efd17b);color:#756438;box-shadow:inset 0 1px #fff9df,0 2px #c9b77e}
+.soft-arena .vb-sound-tests button,.soft-arena .vb-setting-links button{background:var(--sa-button);border:1px solid #bdd1dc;border-radius:13px;color:#597b92;box-shadow:var(--sa-lift)}
+/* Match frame. The court stays unobstructed; only controls get molded surfaces. */
+.soft-arena #matchView{background:linear-gradient(#f6f9f8,#e8f1f4);color:#466b80}
+.soft-arena #matchView .scoreboard{background:linear-gradient(135deg,#5c8095,#3c5d73);border:3px solid #fff;border-bottom:5px solid #b6cbd3;border-radius:23px;box-shadow:inset 0 2px #99b2be,0 4px 10px #567c8c20;color:#fff;margin:6px 8px;flex-shrink:0}
+.soft-arena #matchView .team-name{color:#f8faf0;font-weight:900}.soft-arena #matchView .team-name small{color:#d9e9ef}.soft-arena #matchView .scores>span{color:#c6dae4}
+.soft-arena #matchView .scores strong,.soft-arena #matchView #themScore{background:linear-gradient(#37596f,#2a485e);border:1px solid #6e8a9e;border-radius:9px;color:#ffeb9e;text-shadow:0 2px #203c5144;font-family:inherit;font-style:normal;box-shadow:inset 0 2px 3px #1c3d5a55,0 1px #a5bdc9}
+.soft-arena #matchView #themScore{color:#fffaf0}.soft-arena #matchView #setLabel{color:#e0edf2}.soft-arena #matchView .serve-dot{color:#ffe38d}
+.soft-arena #matchView .badge,.soft-arena #matchView .badge.blue{color:#fff7d9;background:#7da99d;border:1px solid #c5ded3;border-radius:9px;box-shadow:inset 0 1px #d4e8dc55,0 2px #31576f}
+.soft-arena #matchView .badge.blue{background:#839db6;border-color:#d0deec;color:#fff}
+.soft-arena #matchView .match-main{background:#e6f0f2;padding:0 8px}
+.soft-arena #matchView .match-main>.arena{border:3px solid #fff;border-radius:23px;background:#accaca;box-shadow:inset 0 2px #d9e9ec,0 3px #b5cbd2;isolation:isolate}
+.soft-arena #matchView .arena:after{border:0}
+.soft-arena #matchView .arena-top .broadcast,.soft-arena #matchView .morale-hud,.soft-arena #matchView #speedBtn{background:linear-gradient(#fbfdfdeF,#e7f1f5ed);border:1px solid #bdcfd9;border-radius:11px;color:#51758d;box-shadow:inset 0 1px #fff,0 2px #8eaeb999}
+.soft-arena #matchView .broadcast i{background:#d5b969;box-shadow:none}.soft-arena #matchView .rotation-label{color:#496e82;text-shadow:0 1px #edf8f266}
+.soft-arena #matchView .match-stat-panel{background:linear-gradient(#f6fafc,#e7f0f5);border:1px solid #c6d9e1;border-radius:15px;box-shadow:inset 0 2px #fff,0 3px #b7ccd5;margin:6px 0;height:48px;flex-basis:48px}
+.soft-arena #matchView .match-stat-heading button{background:var(--sa-button);border:1px solid #bfd3de;color:#557d94;border-radius:10px;box-shadow:inset 0 1px #fff,0 2px #a8c0cf}
+.soft-arena #matchView .match-stat-metric{border-left-color:#c1d4df}.soft-arena #matchView .match-stat-metric>span{color:#6c8b9d}.soft-arena #matchView .match-stat-metric strong{color:#496f86;font-family:inherit;font-weight:900}.soft-arena #matchView .match-stat-metric strong small{color:#6c8b9d}
+.soft-arena #matchView .command-panel{background:linear-gradient(#e6f1f5,#f8faf6);background-image:none;border-top:2px solid #fff;box-shadow:0 -3px 12px #7098a31a;color:#4f7489}
+.soft-arena #matchView .command-panel #coach .coach-speech{background:linear-gradient(#fffef9,#f0f6f7);border:1px solid #c1d6df;border-bottom:3px solid #b5cbd4;border-radius:15px 15px 15px 4px;box-shadow:inset 0 2px #fff!important}
+.soft-arena #matchView .command-panel #coach .coach-speech b{color:#3f647b}.soft-arena #matchView .command-panel #coach .coach-speech span{color:#73909f}
+.soft-arena #matchView .command-panel #coach #coachSkill{background:linear-gradient(#fff0b9,#f1d181);border:1px solid #d6be7b;border-bottom:3px solid #bda567;border-radius:13px;color:#53606a;box-shadow:inset 0 2px #fff9de,0 3px #bccbd0}
+.soft-arena #matchView .command-panel #coach #coachSkill b,.soft-arena #matchView .command-panel #coach #coachSkill small{color:#53606a!important}
+.soft-arena #matchView .command-panel #coach #coachSelect{background:linear-gradient(#d89075,#b86e56);border:1px solid #b9755d;border-bottom:3px solid #91543f;border-radius:13px;color:#fff8ef;box-shadow:inset 0 2px #f2c7aa,0 3px #bdcbd0}
+.soft-arena #matchView .command-panel #coach #coachSelect b,.soft-arena #matchView .command-panel #coach #coachSelect small{color:#fff9ef!important}
+.soft-arena #matchView .call-window-heading,.soft-arena #matchView .call-window-heading span,.soft-arena #matchView .desk-actions>span,.soft-arena #matchView .read-caption,.soft-arena #matchView .lane-bars b{color:#58798b}
+.soft-arena #matchView .command-panel .touch-tactic{background:linear-gradient(#d78b74,#bc6b56);color:#fffaf2;border:1px solid #b76c59;border-bottom:4px solid #8f503f;border-radius:15px;box-shadow:inset 0 2px #efb89e,0 3px #bfced1}
+.soft-arena #matchView .command-panel[data-command="defense"] .touch-tactic{background:linear-gradient(#7a9fb7,#537b99);color:#fff;border-color:#577f9c;border-bottom-color:#3c5c77;box-shadow:inset 0 2px #b0cbdb,0 3px #bfced1}
+.soft-arena #matchView .command-panel .touch-tactic:hover:not(:disabled){filter:brightness(1.05);background:linear-gradient(#df9b83,#c27760);color:#fff}
+.soft-arena #matchView .command-panel[data-command="defense"] .touch-tactic:hover:not(:disabled){background:linear-gradient(#8aabc1,#628ca8);color:#fff}
+.soft-arena #matchView .command-panel .touch-tactic.selected{background:linear-gradient(#fff0b6,#efd17b)!important;color:#466072!important;border-color:#d7bb72!important;border-bottom-color:#bca161!important;box-shadow:inset 0 2px #fff9df,0 3px #bcc9cd}
+.soft-arena #matchView .command-panel .touch-tactic:active:not(:disabled){transform:translateY(2px);box-shadow:inset 0 1px #ffffff55,0 1px #bfced1}
+.soft-arena #matchView .command-panel .touch-tactic:disabled{background:linear-gradient(#e0e9ed,#ccdce3);color:#738e9c;border-color:#bdced6;box-shadow:inset 0 2px #eff5f8,0 2px #afc3cc;opacity:1}
+.soft-arena #matchView .zone-board{background:linear-gradient(#a6c4ce,#8dacb8);border:2px solid #d9e9eb;border-bottom:4px solid #7698a6;border-radius:18px;box-shadow:inset 0 3px #d9e9ec,0 3px #b4ccd4;padding:7px;gap:6px}
+.soft-arena #matchView .zone-board button{background:linear-gradient(#fffef4,#e6f0f4);border:1px solid #cedde1;border-bottom:3px solid #9bb5c4;border-radius:13px;color:#4c6b7e;box-shadow:inset 0 2px #fff,0 2px #7092a333;font-family:inherit;font-weight:900}
+.soft-arena #matchView .zone-board button:hover,.soft-arena #matchView .zone-board button.selected,.soft-arena #matchView .zone-board button[aria-pressed=true]{background:linear-gradient(#fff2bf,#f1d486);border-color:#dec77d;border-bottom-color:#b9a269;color:#4b6170}
+.soft-arena #matchView .pattern-line,.soft-arena #matchView .read-meter{background:linear-gradient(#e2eef3,#d2e3eb);border:1px solid #b0c9d6;border-radius:12px;box-shadow:inset 0 2px #f8fcff;color:#53758a}
+.soft-arena #matchView .pattern-line small,.soft-arena #matchView .pattern-line b{color:#597e93}.soft-arena #matchView .lane-bars i{background:linear-gradient(#87b4bd,#608d9f);border-color:#91b7c1;border-radius:5px 5px 0 0}
+.soft-arena #matchView .touch-toolbar button,.soft-arena #matchView .desk-actions button{background:var(--sa-button);border:1px solid #b5cdd8;border-bottom:3px solid #a7bdc9;border-radius:10px;color:#587b90;box-shadow:inset 0 1px #fff}
+.soft-arena #matchView .preparation-signal{background:linear-gradient(#d6e9f4,#b5d0e1)!important;color:#496b80;border-radius:17px;border:1px solid #adc6d5;box-shadow:inset 0 2px #eef9ff,0 3px #a3bdcc}
+.soft-arena #matchView .preparation-signal[data-kind="attack"]{background:linear-gradient(#f7e6ce,#e9c7ad)!important;color:#80604c}
+.soft-arena #matchView .preparation-signal strong,.soft-arena #matchView .preparation-signal span{color:inherit}
+.soft-arena #matchView .call-window-track,.soft-arena #matchView .idle-strip{background:#bbd1dc;border-radius:4px;box-shadow:inset 0 1px 2px #6a8c9e33}.soft-arena #matchView .call-window-track i{background:#c0876c}.soft-arena #matchView .command-panel[data-command="defense"] .call-window-track i{background:#648ea8}
+.soft-arena #matchView .court-call:not(.compact){background:linear-gradient(#fffef5,#eaf3f7);border:2px solid #fff;border-bottom:4px solid #b3cad7;border-radius:20px;box-shadow:inset 0 2px #fff,0 5px 18px #486d8324}
+.soft-arena #matchView .court-call>span,.soft-arena #matchView .court-call h2,.soft-arena #matchView .court-call p{color:#4c7188}
+.soft-arena #matchView .point-flash{background:linear-gradient(#fff9df,#f3e0a5);border:2px solid #fff;border-bottom:4px solid #c7b77e;border-radius:18px;color:#5b7180!important;text-shadow:none;box-shadow:0 5px 18px #45667828}
+.soft-arena #matchView .pause-overlay button{background:var(--sa-button);color:#527b91;border:1px solid #bdd2df;border-bottom:3px solid #a2bbcc;border-radius:15px;box-shadow:inset 0 2px #fff,0 3px #89a6b944}
+@media(max-width:760px){.soft-arena .sim-shell.ux-shell .ux-bottom-nav{background:linear-gradient(#f9fcfd,#e8f1f5);border:0;border-top:2px solid #fff;box-shadow:0 -3px 12px #6f95a31c;padding-top:5px}.soft-arena .sim-shell.ux-shell .ux-bottom-nav button{border-radius:15px!important}.soft-arena .sim-shell.ux-shell .ux-bottom-nav button.active{background:linear-gradient(#fff4cb,#f3d991)!important;color:#4c6675!important;box-shadow:inset 0 1px #fff9e8,0 2px #c7b47b}.soft-arena .ux-club-header h1{font-size:23px}.soft-arena .ux-shell .sim-page{padding:15px 14px 28px}.soft-arena .ux-coach-banner h2{font-size:18px}.soft-arena .ux-next-match{padding:4px 13px 15px;border-radius:22px}.soft-arena .ux-match-pair>div>b{font-size:17px}.soft-arena .ux-club-pulse{margin-top:13px}.soft-arena .ux-shell .ux-shortcuts button{padding:11px 8px;border-radius:16px}.soft-arena .ux-shell .ux-player-card{padding:8px 7px 8px 4px;gap:6px}.soft-arena .ux-shell .ux-player-art{border-radius:14px}.soft-arena .ux-shell .ux-player-copy>b{font-size:17px}.soft-arena .ux-player-stats strong{font-size:18px}.soft-arena .vb-team-values{margin-bottom:15px}.soft-arena .vb-team-values b{font-size:19px}.soft-arena .vb-lineup-court{padding:8px 11px 8px}.soft-arena .vb-court-row{gap:9px;padding-left:5px;padding-right:5px;padding-bottom:10px}.soft-arena .sim-shell.ux-shell .vb-court-card{padding:6px;min-height:138px;border-radius:15px}.soft-arena .vb-libero-card{margin-bottom:15px!important}.soft-arena .vb-bench-grid{gap:11px}.soft-arena .sim-shell.ux-shell:has(.vb-match-action){grid-template-rows:65px minmax(0,1fr) 76px calc(65px + env(safe-area-inset-bottom))}.soft-arena .vb-match-action{padding:9px 14px 14px}.soft-arena .sim-shell.ux-shell .vb-match-action #clubPlay{min-height:48px}.soft-arena #matchView .scoreboard{margin:4px 7px;border-radius:19px;border-width:2px;border-bottom-width:4px;flex-basis:54px;height:54px;min-height:54px}.soft-arena #matchView .scores strong{height:31px;font-size:26px}.soft-arena #matchView .match-main{padding:0 6px}.soft-arena #matchView .match-main>.arena{border:2px solid #fff;border-radius:19px}.soft-arena #matchView .match-stat-panel{margin:5px 0;height:45px;flex-basis:45px;padding:4px 6px}.soft-arena #matchView .match-stat-heading button{min-height:29px}.soft-arena #matchView .match-stat-metric>span{font-size:10px}.soft-arena #matchView .match-stat-metric strong{font-size:17px}.soft-arena #matchView .command-panel .touch-tactic{border-radius:13px}.soft-arena #matchView .zone-board{padding:5px;gap:5px;border-radius:16px}.soft-arena #matchView .zone-board button{border-radius:11px}.soft-arena #matchView .command-panel #coach #coachSkill,.soft-arena #matchView .command-panel #coach #coachSelect{border-radius:11px}}
+@media(prefers-reduced-motion:reduce){body.soft-arena button{transition:none}}
+/* Dark ink on the lighter command caps keeps the reference's softness readable. */
+.soft-arena .sim-shell.ux-shell .ux-bottom-nav button{color:#536f81}
+.soft-arena .vb-team-values{background:linear-gradient(#4e7085,#3e5e75)}
+.soft-arena #matchView .command-panel .touch-tactic{background:linear-gradient(#f0c7b3,#dba68e);color:#563a32;border-color:#d39d83;border-bottom-color:#b57b65;box-shadow:inset 0 2px #ffe5d8,0 3px #bfced1}
+.soft-arena #matchView .command-panel[data-command="defense"] .touch-tactic{background:linear-gradient(#d1e5f1,#a9cbdc);color:#2e4c60;border-color:#a7c7d9;border-bottom-color:#7399b0;box-shadow:inset 0 2px #f1faff,0 3px #bfced1}
+.soft-arena #matchView .command-panel .touch-tactic:hover:not(:disabled){background:linear-gradient(#f6d4c1,#e5b39d);color:#563a32}
+.soft-arena #matchView .command-panel[data-command="defense"] .touch-tactic:hover:not(:disabled){background:linear-gradient(#e1eff7,#b9d5e5);color:#2e4c60}
+.soft-arena #matchView .command-panel #coach #coachSelect{background:linear-gradient(#f0c7b3,#dba68e);border-color:#d39d83;border-bottom-color:#b57b65;box-shadow:inset 0 2px #ffe5d8,0 3px #bfced1;color:#563a32}
+.soft-arena #matchView .command-panel #coach #coachSelect b,.soft-arena #matchView .command-panel #coach #coachSelect small{color:#563a32!important}
+.soft-arena .vb-card-energy{padding-right:18px}
+.soft-arena #matchView .scoreboard .badge{font-size:20px!important;line-height:1;text-indent:0}
+.soft-arena #matchView .command-panel .touch-tactic b,.soft-arena #matchView .command-panel .touch-tactic small{color:inherit}

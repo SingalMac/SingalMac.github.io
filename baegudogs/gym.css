@@ -1,0 +1,54 @@
+body #clubRoot [data-page=overview] .sim-workspace{background:#e6f0ed}
+#clubRoot .ux-shell[data-page=overview] .sim-page{padding:0 0 18px;max-width:1120px}
+#clubRoot .gym85{color:#163249;font-variant-numeric:tabular-nums}
+#clubRoot .gym85 button{font:inherit;letter-spacing:-.035em;cursor:pointer;min-width:0;min-height:0;margin:0;box-shadow:none;border:none;padding:0;text-shadow:none}
+#clubRoot .floor85{position:relative;aspect-ratio:400/342;background:#9b634b url(gym.svg?v=90) center/100% 100%;isolation:isolate;overflow:hidden}
+.floor85 canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#clubRoot .gym85 .ath85{position:absolute;transform:translate(-50%,-92%);width:24%;display:flex;align-items:flex-end;justify-content:center;background:transparent;overflow:visible}
+#clubRoot .gym85 .ath85 span{display:block;transform:translateY(55%);white-space:nowrap;background:#10314aea;border:1px solid #ffefcc;border-radius:6px;box-shadow:0 2px 0 #72381b50;font-size:clamp(11px,3.25vw,15px);font-weight:850;line-height:1.35;color:white;padding:1px 7px}
+.ath85 i{position:absolute;right:-10px;top:-5px;background:#ffca53;color:#172e40;border-radius:50%;width:17px;font-style:normal}
+#clubRoot .gym85 .ath85:is(:active,:hover) span{background:#ffdb74;color:#132f40}
+#clubRoot .gym85 :is(.history85,.camp85){position:absolute;top:1%;height:10%;display:flex;align-items:center;gap:4px;background:#102d41f2;color:#fff5dc;padding:0 10px;border:1px solid #ffda83ad;border-radius:9px;font-size:13px;font-weight:800}
+.history85{left:2%}.history85 b,.camp85{color:#ffda83!important}.camp85{right:2%}
+.jersey85{display:inline-grid;place-items:center;background:#53dfc2;color:#153246;width:23px;aspect-ratio:1;clip-path:polygon(28% 0,42% 12%,58% 12%,72% 0,100% 25%,85% 49%,76% 41%,76% 100%,24% 100%,24% 41%,15% 49%,0 25%);font:bold 10px sans-serif}
+.side85{padding:0 12px}
+#clubRoot #talk85{background:#fffefa;color:#193448;display:flex;align-items:center;border-radius:15px;gap:9px;width:100%;text-align:left;padding:4px 10px 4px 0;box-shadow:0 3px 0 #c0d7d5;margin:9px 0 11px}
+#talk85 img{width:60px;height:59px;object-fit:contain;margin:-7px 0 -1px}
+#talk85 small{display:block;font-size:11px;color:#197267;font-weight:900}
+#talk85 b{font-size:14px;line-height:1.3;word-break:keep-all;display:block}
+#talk85 em{color:#ef9955;font-size:10px;margin-left:auto}
+.ticket85{background:linear-gradient(117deg,#112e45 0 46%,#163a50 46% 53%,#124c55 53%);color:white;border-radius:16px;padding:12px 14px 14px;box-shadow:0 4px 0 #0c2738}
+#clubRoot .ticket85 .stage85{display:flex;width:100%;align-items:center;justify-content:space-between;background:none;color:white;font-size:14px}
+.stage85 span{color:#ffdb7d;font-size:13px;font-weight:800}
+.path85,.links85{display:flex;gap:5px;margin-top:9px}
+.path85 i{flex:1;text-align:center;border-radius:4px;background:#ffffff20;color:#d4e5e7;font:bold 12px/18px sans-serif}
+.path85 .now{background:#ffcf63;color:#132c42}.path85 .win{background:#6fe4c6;color:#112f36}.path85 .loss{background:#bd4a42;color:white}
+.versus85{display:grid;grid-template-columns:1fr auto 1fr;text-align:center;align-items:center;font-size:clamp(17px,5vw,23px);padding:10px 0}
+.versus85 em{font:italic 1000 25px/1 sans-serif;color:#ffbf58}
+#clubRoot .gym85 .play85{display:block;width:100%;padding:10px 0;border-radius:10px;background:linear-gradient(#ffea90,#ffc34b);color:#172f40;box-shadow:0 4px #c37d24;font-size:17px;font-weight:950}
+#clubRoot .links85{margin:15px 0}
+#clubRoot .links85 button{flex:1;font-size:13px;padding:13px 0;background:white;color:#174358;border-radius:10px;box-shadow:0 3px #bfd6d6;font-weight:800}
+#clubRoot .ux-journey{padding:10px 15px}
+.gallery85>div,.gallery85 figure div,.star85{display:flex;align-items:center;justify-content:center;gap:6px}
+.gallery85 figure{margin:16px 0;background:white;border:6px solid white;box-shadow:0 3px 12px #13324d28;transform:rotate(-2deg)}
+.gallery85 figure div{background:url(gym.svg?v=90) center/cover;height:118px;align-items:end;gap:0}
+.gallery85 figure img{width:20%;margin:0 -2%;object-fit:contain;height:auto}
+.gallery85 figcaption{padding:7px;font-weight:800;text-align:center}
+.gallery85 .hall85{flex-wrap:wrap}.hall85 span{display:grid;justify-items:center;font-size:13px}.hall85 .jersey85{width:52px;font-size:18px}
+#modal .star85{background:linear-gradient(110deg,#122e45,#195359);padding:7px;border-radius:14px;text-align:left;margin:12px 0;gap:10px}
+#modal .star85 img{width:74px;height:80px;object-fit:contain}
+#modal .star85 b{display:block;font-size:21px;color:white}
+#modal .star85 small{color:#ffcf62;font-weight:900}
+#modal .star85 span{font-size:12px;color:white}
+.intro85{position:fixed;z-index:500;inset:0;pointer-events:none;background:linear-gradient(126deg,#123e4eed 49.7%,#ffdf89 50%,#722e3eed 50.3%);display:grid;justify-items:center;align-content:center;gap:14px;color:white;font-size:clamp(32px,9vw,64px);animation:fade85 1.2s both}
+.intro85 small{font-size:16px;font-weight:900}.intro85 em{font:italic 1000 52px sans-serif;color:#ffd354;text-shadow:3px 3px #583429}.intro85 b{animation:in85 .36s both}.intro85 strong{animation:in85 .36s both;--from:100vw}
+@keyframes in85{from{transform:translateX(var(--from,-100vw))}to{transform:none}}
+@keyframes fade85{0%,78%{opacity:1}100%{opacity:0}}
+@media(min-width:761px){#clubRoot .gym85{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(312px,1fr);align-items:start;padding:18px 10px 0;gap:5px}.floor85{border-radius:18px;box-shadow:0 5px #143245;position:sticky!important;top:12px}#clubRoot #talk85{margin-top:0}}
+@media(max-width:760px) and (min-width:510px){#clubRoot .gym85{max-width:520px;margin:auto}}
+@media(prefers-reduced-motion:no-preference){.star85,.ux-growth-result,.ux-upgrade-confirm .ux-big-stat strong{animation:bloom85 .45s both}.ux-player-card:active{transform:scale(.97)}@keyframes bloom85{0%{opacity:0;transform:scale(.85)}65%{transform:scale(1.04)}100%{transform:none;opacity:1}}}
+body.soft-arena #clubRoot .ux-shell .ux-player-card{background:linear-gradient(116deg,#d2efea 0 34%,#afded9 34% 36%,#fffefa 36.5%)!important;border:1px solid #9cbfc1!important;box-shadow:0 3px #8daeb8!important;border-radius:14px!important}
+body.soft-arena #clubRoot .ux-shell .ux-player-card.can-grow{background:linear-gradient(116deg,#ffe8a5 0 34%,#f1bc55 34% 36%,#fffdf6 36.5%)!important;border-color:#d8a444!important;box-shadow:0 3px #cb9135!important}
+#clubRoot .ux-player-art img{filter:drop-shadow(1px 3px 1px #17384826)}
+#clubRoot .ux-player-card .ux-player-role{flex-wrap:wrap;gap:3px}
+#clubRoot .ux-player-card .ux-player-role small{white-space:normal;word-break:keep-all;line-height:1.25}

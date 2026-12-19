@@ -1,0 +1,116 @@
+/* Wonderdogs v59. Club kit, white match sheets, orange whistle.
+   UI surfaces are neutral; color carries team identity or interaction state. */
+:root{--wd-green:#242935;--wd-ink:#242935;--wd-paper:#f7f7f2;--wd-white:#fff;--wd-canvas:#e5e6e9;--wd-line:#c8ccd5;--wd-muted:#717a8c;--wd-orange:#b94720;--wd-orange-edge:#78311c;--wd-blue:#224f73;--wd-text-on-dark:#fff;--bg:var(--wd-green);--lime:#e7833e;--text:#fff;--muted:#c8ccd5}
+body.manager-open,body:not(.manager-open){background:var(--wd-green)}
+body:not(.manager-open)>header{background:var(--wd-green);border-bottom-color:#454e62}
+.brand-mark{color:#fff}.brand small{color:#c8ccd5}.tab.active{color:#fff;border-color:#d86c35}.tab span{background:#fff;color:var(--wd-green)}
+/* Manager desk: colored chrome, neutral information panels. */
+.sim-shell.ux-shell{background:var(--wd-canvas);color:var(--wd-ink)}
+.ux-shell .sim-workspace{background:var(--wd-canvas)}
+.sim-shell.ux-shell>.ux-club-header{background:var(--wd-green);border-bottom:1px solid #303749;color:#fff}
+.ux-club-header h1{color:#fff}.ux-club-header small{color:#c8ccd5}
+.ux-club-header button{background:#303749;color:#fff;border-color:#717a8c;border-radius:8px}
+.sim-shell.ux-shell .ux-bottom-nav{background:var(--wd-green);border-color:#303749}
+.sim-shell.ux-shell .ux-bottom-nav button{color:#c8ccd5;border-radius:8px;background:transparent}
+.sim-shell.ux-shell .ux-bottom-nav button.active{background:#fff!important;color:var(--wd-green)!important;box-shadow:inset 0 -3px var(--wd-orange)}
+.ux-bottom-nav button i,.ux-notify{background:var(--wd-orange)}
+.ux-coach-banner{background:var(--wd-white);border:1px solid var(--wd-line);border-left:4px solid var(--wd-green);border-radius:9px;color:var(--wd-ink)}
+.ux-coach-banner h2{color:var(--wd-ink)}.ux-coach-banner small{color:var(--wd-muted)}.ux-team-mark{color:var(--wd-green);opacity:.06}
+.ux-next-match{border-color:var(--wd-line);border-top:3px solid var(--wd-green);border-radius:10px}
+.ux-shell .ux-main-action,#modal .ux-main-action{background:var(--wd-orange)!important;border-bottom-color:var(--wd-orange-edge);color:#fff!important;border-radius:8px;box-shadow:none}
+.ux-shell .ux-main-action:hover:not(:disabled),#modal .ux-main-action:hover:not(:disabled){background:#a43a18!important}
+.ux-shell .ux-main-action:disabled{background:#e5e6e9!important;color:#454e62!important;border-color:#c8ccd5}
+.ux-crest{background:var(--wd-green);border-color:#c8ccd5;color:#fff;border-radius:6px 6px 16px 16px}
+.ux-crest.away{background:#303e48;border-color:#a8b4b9;color:#fff}
+.ux-shell .ux-lineup-strip button,.ux-shell .ux-lineup-strip button:hover{background:#fff!important;border-color:var(--wd-line);border-radius:8px}
+.ux-shell .ux-lineup-strip button small{color:var(--wd-muted)}
+.ux-shell .ux-player-art{background:#e5e6e9;border-radius:0 8px 8px 0}
+.ux-shell .ux-player-card{border-color:var(--wd-line);border-radius:10px;background:#fff;color:var(--wd-ink)}
+.ux-shell .ux-player-card.can-grow{border:2px solid var(--wd-orange)}
+.ux-card-action,.ux-player-stats,.ux-player-role small{color:var(--wd-muted)}
+.can-grow .ux-card-action{color:#8f3418}.ux-xp{color:var(--wd-green)}
+.ux-shell .ux-bench-strip button,.ux-shell .ux-shortcuts button{border-color:var(--wd-line);border-radius:8px}
+.ux-shell .ux-filter-row button{color:var(--wd-ink);border-color:#c8ccd5;border-radius:7px}
+.ux-shell .ux-filter-row button.selected{background:var(--wd-green);color:#fff;border-color:var(--wd-green)}
+.ux-segments{background:#e5e6e9;border-radius:9px}.ux-shell .ux-segments button{color:#454e62;border-radius:6px}
+.ux-shell .ux-segments button.selected{background:#fff;color:var(--wd-green);box-shadow:none}
+.ux-segments i{background:var(--wd-orange)}
+.ux-shell .ux-daily-presets button.selected,.ux-shell .ux-plan-list button.selected{background:#fff;border:2px solid var(--wd-green);box-shadow:inset 0 -3px var(--wd-green)}
+.ux-shell .ux-plan-list button,.ux-shell .ux-daily-presets button{border-radius:9px}
+.ux-shell .sim-court{background:#303749;border-color:#717a8c;border-radius:10px}
+.ux-shell .sim-position>button{background:#fff!important;color:var(--wd-green)!important;border-color:#fff;border-bottom-color:#c8ccd5;border-radius:7px}
+.ux-shell .sim-position>button>b{color:var(--wd-green)}
+.ux-shell .sim-position>small,.ux-shell .sim-position>small b,.ux-shell .sim-position-health,.ux-shell .sim-position-health b,.ux-shell .sim-court-footer,.ux-shell .sim-court-footer>span{color:#f5f5ef}
+.ux-shell .sim-libero-pick,.ux-shell .sim-libero-pick select{background:#fff;border-color:var(--wd-line);color:var(--wd-ink)}
+.ux-state{background:#e5e6e9;color:#454e62}.ux-energy{background:#e5e6e9}.ux-energy em{background:#454e62}.ux-energy em.low{background:var(--wd-orange)}
+/* Player sheet: stop tinting the whole sheet with a different pastel per player. */
+#modal:has(.ux-player-profile),#modal:has(.ux-upgrade-confirm){background:var(--wd-paper);color:var(--wd-ink);border-color:var(--wd-line);border-radius:12px}
+.ux-player-profile>header{background:#e5e6e9;border:0;border-bottom:3px solid var(--wd-green);border-radius:8px}
+.ux-confirm-portrait{background:#e5e6e9;border-radius:9px}
+#modal .ux-growth-row{background:#fff;border-color:#c8ccd5;border-bottom-color:#a2a8b7;color:var(--wd-ink);border-radius:8px}
+#modal .ux-growth-row:disabled{background:#e5e6e9;color:#454e62;border-color:#c8ccd5}
+.ux-growth-row em{background:#454e62}.ux-growth-row u{background:var(--wd-orange)}
+.ux-big-stat strong{color:var(--wd-green)}.ux-growth-result{background:#e5e6e9;color:var(--wd-green);border-left:3px solid var(--wd-green)}
+/* Match controls: forest club chrome, neutral scoreboard, clear attack/defense. */
+#matchView .scoreboard{background:#f7f7f2;color:var(--wd-ink);border-color:#c8ccd5;box-shadow:none}
+#matchView .team-name,#matchView #setLabel{color:var(--wd-ink)}#matchView .team-name small{color:var(--wd-muted)}
+#matchView .scores strong{background:#242935;color:#fff;border-color:#242935;text-shadow:none;box-shadow:0 2px #a2a8b7}
+#matchView #themScore{background:#303749;border-color:#303749;color:#fff;text-shadow:none}
+#matchView .badge,#matchView .badge.blue{background:var(--wd-green);color:#fff;border-color:#c8ccd5;border-radius:5px}
+#matchView .badge.blue{background:#3c4b54}
+#matchView .serve-dot{color:var(--wd-orange)}
+#matchView .match-main,#matchView .match-main>.arena{background:#303749}
+#matchView .match-stat-panel{background:#f5f5ef;border-color:#c8ccd5}
+#matchView .match-stat-metric>span,#matchView .match-stat-metric strong small{color:#454e62}
+#matchView .match-stat-metric strong{color:var(--wd-green)}
+#matchView .match-stat-heading button{background:#fff;color:var(--wd-green);border-color:#a2a8b7;box-shadow:none}
+#matchView .arena-top .broadcast,#matchView .morale-hud,#matchView #speedBtn{background:#12392fec;color:#fff;border-color:#a2a8b7;box-shadow:none;border-radius:5px}
+#matchView .broadcast i{background:#f17735}
+#matchView .rally-badge,#matchView .rotation-label{color:#fff;text-shadow:0 1px 3px #242935}
+#matchView .command-panel{background:#242935;background-image:none;color:#fff;border-color:#454e62;box-shadow:none}
+#matchView .command-panel #coach .coach-speech{background:#fff;border-color:#c8ccd5;border-bottom-color:#a2a8b7;border-radius:8px 8px 8px 2px;box-shadow:none}
+#matchView .command-panel #coach .coach-speech b{color:var(--wd-ink)}
+#matchView .command-panel #coach .coach-speech span{color:var(--wd-muted)}
+#matchView .command-panel #coach #coachSkill{background:#f7f7f2;color:var(--wd-green);border-color:#fff;border-bottom-color:#a2a8b7;box-shadow:none;border-radius:7px}
+#matchView .command-panel #coach #coachSkill small{color:#454e62}
+#matchView .command-panel #coach #coachSelect{background:var(--wd-orange);color:#fff;border-color:#c45b31;border-bottom-color:#78311c;box-shadow:none;border-radius:7px}
+#matchView .command-panel #coach #coachSelect small{color:#fff}
+#matchView .call-window-heading,#matchView .call-window-heading span,#matchView .lane-bars b,#matchView .desk-actions>span{color:#e5e6e9}
+#matchView .command-panel .touch-tactic{background:#b94720;color:#fff;border-color:#cf653a;border-bottom-color:#78311c;box-shadow:none;border-radius:8px}
+#matchView .command-panel .touch-tactic:hover:not(:disabled){background:#a43a18;color:#fff}
+#matchView .command-panel[data-command="defense"] .touch-tactic{background:#224f73;color:#fff;border-color:#547c99;border-bottom-color:#142f46;box-shadow:none}
+#matchView .command-panel[data-command="defense"] .touch-tactic:hover:not(:disabled){background:#183e5d;color:#fff}
+#matchView .command-panel .touch-tactic.selected{background:#fff!important;color:#242935!important;border-color:#fff!important;border-bottom-color:#a2a8b7!important;box-shadow:inset 0 0 0 2px #242935}
+#matchView .command-panel .touch-tactic:disabled{background:#454e62;color:#c8ccd5;border-color:#454e62;box-shadow:none}
+#matchView .touch-toolbar button,#matchView .desk-actions button{background:#e5e6e9;color:#242935;border-color:#c8ccd5;border-bottom-color:#a2a8b7;box-shadow:none}
+#matchView .zone-board{background:#303749;border-color:#717a8c;box-shadow:none;border-radius:8px}
+#matchView .zone-board button{background:#f7f7f2;color:var(--wd-green);border-color:#c8ccd5;border-bottom-color:#a2a8b7;border-radius:6px}
+#matchView .zone-board button:hover{background:#fff}
+#matchView .pattern-line{background:#303749;color:#fff;border-color:#717a8c}
+#matchView .pattern-line small,#matchView .pattern-line b{color:#e5e6e9}
+#matchView .read-meter{background:#303749;border-color:#717a8c}
+#matchView .read-caption{color:#e5e6e9}.lane-bars i{background:#a2a8b7}
+#matchView .preparation-signal{background:#203d4a!important;color:#fff}
+#matchView .preparation-signal[data-kind="attack"]{background:#5a3424!important;color:#fff}
+#matchView .preparation-signal strong,#matchView .preparation-signal span{color:#fff}
+#matchView .court-call:not(.compact){background:#f7f7f2f5;color:var(--wd-green);border-color:#717a8c;border-bottom-color:#454e62;border-radius:8px}
+#matchView .court-call>span,#matchView .court-call h2,#matchView .court-call p{color:var(--wd-green)}
+/* Secondary dialogs and story use the same paper/kit palette. */
+dialog:has(.sim-player-dialog),dialog:has(.pattern-note),dialog:has(.story-scene),dialog:has(.story-summary),dialog:has(.story-ready),dialog:has(.prologue-select),dialog:has(.prologue-runs){background:var(--wd-paper);color:var(--wd-ink);border-color:#a2a8b7}
+#modal .prologue-select,#modal .prologue-runs,.story-dialogue,.story-scene-actions,.story-skip{background:var(--wd-paper);color:var(--wd-ink)}
+.story-dialogue{border-top-color:var(--wd-orange)}.story-scene header{background:var(--wd-green);color:#fff}.story-scene header small{color:#c8ccd5}
+.story-entry{background:var(--wd-green);color:#fff;border-color:#717a8c;border-left-color:var(--wd-orange)}
+.story-entry small,.story-entry span{color:#c8ccd5}.story-entry button{background:#fff;color:var(--wd-green);border-color:#e5e6e9;border-bottom-color:#a2a8b7}
+#modal .story-scene-actions .primary,.story-summary>button,.story-ready>button,#modal #newStoryRun{background:var(--wd-green);color:#fff;border-color:#242935}
+.story-ticket{background:#e5e6e9;border-color:#c8ccd5}.story-ticket b{color:var(--wd-green)}
+.story-team-stats>span,.story-summary>button.secondary,#modal .prologue-run-list>button{background:#e5e6e9;color:var(--wd-green);border-color:#c8ccd5}
+@media(max-width:760px){.sim-shell.ux-shell .ux-bottom-nav{background:var(--wd-green);border-color:#454e62}.sim-shell.ux-shell .ux-bottom-nav button{color:#e5e6e9}.sim-shell.ux-shell .ux-bottom-nav button.active{background:#fff!important;color:#242935!important}}
+body:not(.manager-open)>header .tab{background:transparent;color:#c8ccd5;border-color:transparent;box-shadow:none}
+body:not(.manager-open)>header .tab.active{background:#fff;color:#242935;border-color:#fff;border-bottom-color:#b94720;box-shadow:none}
+body:not(.manager-open)>header .header-tools button{background:#303749;color:#fff;border-color:#717a8c;box-shadow:none}
+#matchView .command-panel #coach #coachSkill b{color:#242935!important}
+#matchView .command-panel #coach #coachSelect b{color:#fff!important}
+#matchView .pause-overlay button{background:#fff;color:#242935;border-color:#c8ccd5;border-bottom-color:#a2a8b7;box-shadow:none}
+#matchView .point-flash{background:#fff;color:#242935;border-color:#242935;box-shadow:none;text-shadow:none}
+#matchView .point-flash small{color:#454e62;text-shadow:none}
+#matchView .point-flash.lost{background:#fff;color:#71361e;border-color:#8e4425}

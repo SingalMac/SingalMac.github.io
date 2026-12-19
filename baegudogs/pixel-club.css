@@ -1,0 +1,115 @@
+/* v60: retro sports UI. Crisp Korean type, squared frames and a limited arcade palette. */
+:root{--px-ink:#242935;--px-paper:#f5f5ef;--px-canvas:#dce0e7;--px-line:#a1a9b9;--px-muted:#5e6675;--px-yellow:#ffca62;--px-red:#bd453b;--px-blue:#365ba0;--wd-green:#242935;--wd-ink:#242935;--wd-paper:#f5f5ef;--wd-canvas:#dce0e7;--wd-line:#a1a9b9;--wd-muted:#5e6675;--wd-orange:#ffca62;--wd-orange-edge:#ab792b;--wd-blue:#365ba0;--bg:#242935;--lime:#ffca62}
+body.manager-open,body:not(.manager-open),body:not(.manager-open)>header{background:#242935}
+body:not(.manager-open)>header{border-bottom:3px solid #ffca62}
+body:not(.manager-open)>header .tab,body:not(.manager-open)>header .header-tools button{border-radius:0;background:#333b4d;border:1px solid #7c879b;color:#fff;box-shadow:none}
+body:not(.manager-open)>header .tab.active{background:#ffca62;color:#242935;border-color:#ffca62;box-shadow:0 2px #966d2e}
+.brand-mark{color:#ffca62}.brand small{color:#c2c9d7}
+/* No pill surfaces, soft shadows or gradients in the manager chrome. */
+.ux-shell button,.ux-shell select,.ux-shell details,.ux-shell .ux-segments,.ux-shell .ux-coach-banner,.ux-shell .ux-next-match,.ux-shell .ux-player-art,.ux-shell .ux-fixtures section,.ux-shell .ux-opponent,.ux-shell .ux-recovery-list section,.ux-shell .ux-state,.ux-shell .ux-energy,.ux-shell .ux-energy em,.ux-shell .ux-plan-counts span,.ux-shell .sim-court,.ux-shell .sim-libero-pick,#modal .ux-player-profile button,#modal .ux-player-profile details,#modal .ux-player-profile>header,#modal .ux-upgrade-confirm button,#modal .ux-confirm-portrait{border-radius:0!important}
+.ux-shell svg{stroke-linecap:square;stroke-linejoin:miter}
+.sim-shell.ux-shell>.ux-club-header{background:#242935;border-bottom:3px solid #ffca62}
+.ux-club-header button{background:#333b4d;border:1px solid #7c879b;color:#fff;box-shadow:2px 2px #161a24}
+.ux-club-header h1{letter-spacing:-.8px;color:#fff}.ux-club-header small{color:#c2c9d7}
+.ux-shell .sim-workspace{background:#dce0e7}
+.sim-shell.ux-shell .ux-bottom-nav{background:#303749;border-color:#7c879b}
+.sim-shell.ux-shell .ux-bottom-nav button{color:#d4dae5;border:1px solid transparent;border-radius:0;background:transparent}
+.sim-shell.ux-shell .ux-bottom-nav button.active{color:#242935!important;background:#ffca62!important;border-color:#f8db91;box-shadow:3px 3px #181d28}
+.ux-bottom-nav button i,.ux-notify{border-radius:0;background:#e06a53;box-shadow:1px 1px #242935}
+.ux-shell .ux-coach-banner{background:#303749;border:2px solid #242935;color:#fff;box-shadow:3px 3px #a8b0bf}
+.ux-coach-banner h2{color:#fff}.ux-coach-banner small{color:#ffca62}.ux-team-mark{color:#fff;opacity:.08}
+.ux-next-match{border:2px solid #59657c;border-top:5px solid #242935;background:#f5f5ef;box-shadow:3px 3px #afb7c5}
+.ux-next-match>.ux-section-label>b{padding-left:11px;position:relative}
+.ux-next-match>.ux-section-label>b:before{content:'';position:absolute;left:0;top:5px;width:5px;height:5px;background:#bd453b;box-shadow:0 6px #bd453b}
+.ux-crest,.ux-crest.away{border-radius:0;background:#303749;border:2px solid #242935;color:#ffca62;box-shadow:3px 3px #a9b2c2;font-family:monospace}
+.ux-crest.away{background:#edf0f6;color:#3c506e;border-color:#69788f}
+.ux-match-pair>strong{font-family:monospace;color:#6b7485;font-weight:900}
+.ux-shell .ux-main-action,#modal .ux-main-action{border:2px solid #242935;border-bottom:4px solid #242935;background:#ffca62!important;color:#242935!important;border-radius:0!important;box-shadow:3px 3px #a9b2c2}
+.ux-shell .ux-main-action:hover:not(:disabled),#modal .ux-main-action:hover:not(:disabled){background:#ffd98a!important;color:#242935!important}
+.ux-shell .ux-main-action:active:not(:disabled),#modal .ux-main-action:active:not(:disabled){transform:translate(2px,2px);box-shadow:1px 1px #a9b2c2}
+.ux-shell .ux-main-action:disabled{background:#c9ced8!important;color:#566071!important;border-color:#929cad;box-shadow:none}
+.ux-club-pulse b,.ux-xp,.ux-big-stat b,.ux-big-stat strong,.ux-growth-row>strong{font-family:ui-monospace,'Courier New',monospace;font-variant-numeric:tabular-nums}
+.ux-shell .ux-shortcuts button,.ux-shell .ux-player-card,.ux-shell .ux-lineup-strip button,.ux-shell .ux-lineup-strip button:hover,.ux-shell .ux-bench-strip button{border:1px solid #8d98ab;background:#f5f5ef!important;color:#242935;box-shadow:2px 2px #bec5d1}
+.ux-shell .ux-player-art{background:#e1e5ec;border-right:1px solid #bdc5d3}
+.ux-shell .ux-player-card.can-grow{border:2px solid #875b13;box-shadow:3px 3px #c6ae78}
+.can-grow .ux-card-action{color:#805014}.ux-xp{color:#303749}
+.ux-state{background:#e1e5ec;color:#424d62;border:1px solid #b5bece}
+.ux-energy{background:#cdd4df}.ux-energy em{background:#5273b1}.ux-energy em.low{background:#bd453b}
+.ux-shell .ux-filter-row button{border:1px solid #8792a6;background:#f5f5ef;color:#384358}
+.ux-shell .ux-filter-row button.selected{border:1px solid #242935;background:#303749;color:#fff;box-shadow:2px 2px #a8b2c3}
+.ux-segments{padding:3px;background:#b9c1d0;border:1px solid #8792a6;gap:3px}
+.ux-shell .ux-segments button{background:transparent;color:#3e4a60}
+.ux-shell .ux-segments button.selected{background:#f5f5ef;color:#242935;box-shadow:2px 2px #8490a4}
+.ux-segments i{background:#303749;color:#ffca62;border-radius:0}
+.ux-shell .sim-court{border:2px solid #242935;background:#465e80;color:#fff;box-shadow:3px 3px #abb4c4}
+.ux-shell .sim-position{border-color:#b9c9e466}.ux-shell .sim-position>small,.ux-shell .sim-position>small b,.ux-shell .sim-position-health,.ux-shell .sim-position-health b,.ux-shell .sim-court-footer,.ux-shell .sim-court-footer>span,.ux-shell .sim-net{color:#f3f5fa}
+.ux-shell .sim-position>button{background:#f5f5ef!important;color:#242935!important;border:1px solid #242935;border-bottom:3px solid #242935;box-shadow:2px 2px #26384f}
+.ux-shell .sim-position>button>b{color:#242935}
+.ux-shell .sim-libero-pick{border:1px solid #8d98ab;background:#f5f5ef}
+.ux-shell .sim-libero-pick select{background:#e8ecf3;color:#303749;border-color:#99a6bc}
+.ux-shell .ux-plan-list button.selected,.ux-shell .ux-daily-presets button.selected{background:#f5f5ef;border:2px solid #303749;box-shadow:inset 0 -3px #ffca62}
+.ux-shell .ux-fixtures section,.ux-shell .ux-opponent,.ux-shell .ux-recovery-list section{background:#f5f5ef;border:1px solid #919db2;box-shadow:2px 2px #bac3d1}
+.ux-shell .ux-fixtures button,.ux-recovery-list button{background:#e0e6f1;border:1px solid #8395b5;color:#303749}
+.ux-details{background:#f5f5ef;border-color:#9ba8bd}.ux-details summary{color:#3d4b64}
+/* Player sheet retains clean illustrated portraits and readable Korean text. */
+#modal:has(.ux-player-profile),#modal:has(.ux-upgrade-confirm){border:3px solid #242935;border-radius:0;background:#f5f5ef;color:#242935;box-shadow:6px 6px #11172580}
+.ux-player-profile>header{background:#e0e5ef;border-bottom:4px solid #303749}
+.ux-player-profile>header h2,.ux-player-profile>header small{color:#303749}
+.ux-player-profile>header .ux-state{background:#f5f5ef;color:#424d62}
+#modal .ux-growth-row{background:#fff;border:1px solid #7d8fae;border-bottom:3px solid #7d8fae;color:#242935;box-shadow:2px 2px #c1c9d8}
+#modal .ux-growth-row:disabled{background:#e0e5ed;color:#5b677d;border-color:#b0bacb;box-shadow:none}
+.ux-growth-row i,.ux-growth-row em,.ux-growth-row u{border-radius:0}.ux-growth-row em{background:#5273b1}.ux-growth-row u{background:#c58a20}
+.ux-growth-row>strong>small,.ux-growth-cost small{color:#835719}.ux-growth-result{background:#ffe3a1;border-left:4px solid #835719;color:#4e3d24;border-radius:0}
+.ux-confirm-portrait{background:#e0e5ef}.ux-big-stat strong{color:#365ba0}.ux-big-stat span{color:#805014}.ux-spend{border-radius:0;background:#e0e5ef}.ux-spend b{color:#99423b}
+/* Match: arcade scoreboard and two clearly separate command palettes. */
+#matchView .scoreboard{background:#f5f5ef;border-color:#69768d;box-shadow:none}
+#matchView .scores strong,#matchView #themScore{border-radius:0;background:#242935;border:1px solid #151a25;color:#ffca62;font-family:ui-monospace,'Courier New',monospace;box-shadow:2px 2px #a8b2c2;text-shadow:none;font-style:normal}
+#matchView #themScore{color:#fff;background:#414b60}
+#matchView .badge,#matchView .badge.blue{background:#303749;color:#ffca62;border-radius:0;border-color:#a6b2c6;box-shadow:none}
+#matchView .badge.blue{background:#465e80;color:#fff}
+#matchView .serve-dot{color:#bd453b}
+#matchView .match-main,#matchView .match-main>.arena{background:#5b7190}
+#matchView .match-stat-panel{background:#e9edf4;border-color:#9facc0}
+#matchView .match-stat-heading button{background:#f5f5ef;color:#303749;border-color:#8b9bb7;border-radius:0;box-shadow:1px 1px #b5c0d2}
+#matchView .match-stat-metric strong{color:#303749;font-family:ui-monospace,'Courier New',monospace}
+#matchView .arena-top .broadcast,#matchView .morale-hud,#matchView #speedBtn{background:#303749;color:#fff;border:1px solid #b0bed7;border-radius:0;box-shadow:2px 2px #17202e88}
+#matchView .broadcast i{background:#ffca62;border-radius:0}
+#matchView .command-panel{background:#303749;background-image:none;border-top:3px solid #697c9d;box-shadow:none;color:#fff}
+#matchView .command-panel #coach .coach-speech{background:#f5f5ef;border:2px solid #242935;border-radius:0;box-shadow:3px 3px #171e2e!important}
+#matchView .command-panel #coach #coachSkill{background:#ffca62;color:#242935;border:1px solid #242935;border-bottom:3px solid #8b6328;border-radius:0;box-shadow:2px 2px #151c29}
+#matchView .command-panel #coach #coachSkill b,#matchView .command-panel #coach #coachSkill small{color:#242935!important}
+#matchView .command-panel #coach #coachSelect{background:#bd453b;color:#fff;border:1px solid #ef8d77;border-bottom:3px solid #71352e;border-radius:0;box-shadow:2px 2px #151c29}
+#matchView .command-panel #coach #coachSelect b,#matchView .command-panel #coach #coachSelect small{color:#fff!important}
+#matchView .command-panel .touch-tactic{background:#bd453b;color:#fff;border:2px solid #f39a85;border-bottom:4px solid #75372e;border-radius:0;box-shadow:2px 2px #171e2e}
+#matchView .command-panel .touch-tactic:hover:not(:disabled){background:#a93832;color:#fff}
+#matchView .command-panel[data-command="defense"] .touch-tactic{background:#365ba0;color:#fff;border-color:#92b5f0;border-bottom-color:#243963;box-shadow:2px 2px #171e2e}
+#matchView .command-panel[data-command="defense"] .touch-tactic:hover:not(:disabled){background:#2b4c89;color:#fff}
+#matchView .command-panel .touch-tactic.selected{background:#ffca62!important;color:#242935!important;border-color:#ffedb7!important;border-bottom-color:#9d762f!important;box-shadow:2px 2px #171e2e}
+#matchView .command-panel .touch-tactic:disabled{background:#485268;color:#c5cee0;border-color:#7785a0;box-shadow:none}
+#matchView .block-location i{background:#b9d1f5!important;border-color:#e3ecfa!important;border-radius:0}
+#matchView .touch-toolbar button,#matchView .desk-actions button,#matchView .pause-overlay button{background:#f5f5ef;color:#303749;border:1px solid #91a0ba;border-bottom:3px solid #7f8da7;border-radius:0;box-shadow:none}
+#matchView .zone-board{background:#414f69;border:2px solid #8c9fbe;border-radius:0;box-shadow:none}
+#matchView .zone-board button{background:#f5f5ef;color:#303749;border:1px solid #b6c5df;border-bottom:3px solid #8b9cba;border-radius:0;box-shadow:2px 2px #1f293b;font-family:ui-monospace,'Courier New',monospace}
+#matchView .zone-board button:hover{background:#ffca62;color:#242935}
+#matchView .pattern-line,#matchView .read-meter{background:#3a475f;border-color:#7c91b2;border-radius:0;color:#fff;box-shadow:none}
+#matchView .pattern-line small,#matchView .pattern-line b,#matchView .read-caption{color:#e1e8f6}
+#matchView .lane-bars i{background:#91add8;border-top-color:#d0def4}
+#matchView .call-window-track,#matchView .idle-strip{background:#606f89;border-radius:0}
+#matchView .call-window-track i{background:#ed8b70}#matchView .command-panel[data-command="defense"] .call-window-track i{background:#87b3f3}
+#matchView .preparation-signal{background:#3b5275!important;color:#fff;border-radius:0}
+#matchView .preparation-signal[data-kind="attack"]{background:#78423b!important;color:#fff}
+#matchView .court-call:not(.compact),#matchView .point-flash{background:#f5f5ef;color:#242935;border:2px solid #303749;border-bottom:5px solid #303749;border-radius:0;box-shadow:4px 4px #17213266}
+#matchView .court-call>span,#matchView .court-call h2,#matchView .court-call p{color:#303749}
+#matchView .point-flash.lost{color:#9b3933;border-color:#713b37}
+/* Keep all ancillary dialogs in the same visual family. */
+dialog:has(.sim-player-dialog),dialog:has(.pattern-note),dialog:has(.story-scene),dialog:has(.story-summary),dialog:has(.story-ready),dialog:has(.prologue-select),dialog:has(.prologue-runs){border:3px solid #303749;border-radius:0;background:#f5f5ef;color:#303749;box-shadow:6px 6px #151c2980}
+.story-entry,.story-scene header{background:#303749;color:#fff;border-color:#8c9fbe;border-left-color:#ffca62;border-radius:0}
+.story-entry small,.story-entry span,.story-scene header small{color:#d3dced}
+.story-dialogue,.story-scene-actions,.story-skip,#modal .prologue-select,#modal .prologue-runs{background:#f5f5ef;color:#303749}
+.story-dialogue{border-top-color:#ffca62}
+.story-dialogue b,.story-dialogue p,.story-scene-title h2,.story-summary h2,.story-ready h2,.pattern-note h2,.pattern-note h3{color:#303749}
+#modal .story-scene-actions .primary,.story-summary>button,.story-ready>button,#modal #newStoryRun,.story-entry button{background:#ffca62;color:#242935;border-color:#8b6328;border-radius:0;box-shadow:2px 2px #acb5c5}
+.story-ticket,.story-team-stats>span,#modal .prologue-run-list>button,.pattern-note .pattern-counts>span{background:#e0e5ef;border-color:#99a8c0;border-radius:0;color:#303749}
+.story-stage{background:linear-gradient(#48546e 0 60%,#b89166 60%)}
+.story-final-score{background:#303749;color:#fff;border-radius:0}
+@media(max-width:760px){.sim-shell.ux-shell .ux-bottom-nav{background:#303749;border-top:2px solid #7c879b}.sim-shell.ux-shell .ux-bottom-nav button{color:#d4dae5}.sim-shell.ux-shell .ux-bottom-nav button.active{background:#ffca62!important;color:#242935!important}}

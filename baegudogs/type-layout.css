@@ -1,0 +1,179 @@
+/* v63: consistent type scale and physical hit areas; preserve the molded v62 skin. */
+body.soft-arena{--ui-caption:12px;--ui-label:14px;--ui-body:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.soft-arena button,.soft-arena select{line-height:1.3}
+.soft-arena .ux-club-header h1{line-height:1.15;letter-spacing:-.5px}
+.soft-arena .ux-club-header small{display:block;line-height:18px;margin-top:3px;font-size:12px}
+.soft-arena .ux-club-header button{width:44px;height:44px;min-height:44px;padding:0;display:grid;place-items:center;flex-shrink:0}
+.soft-arena .ux-club-header button:last-child{font-size:26px;line-height:1;padding-bottom:10px}
+.soft-arena .ux-section-label{align-items:center;min-height:25px;line-height:20px}
+.soft-arena .ux-section-label>b{font-size:15px}.soft-arena .ux-section-label>span{font-size:12px;line-height:18px}
+.soft-arena .ux-section-label button,.soft-arena .ux-shell .ux-filter-row button,.soft-arena .ux-shell .ux-segments button,.soft-arena .sim-shell.ux-shell .vb-lineup-top button{min-height:44px;font-size:14px;line-height:20px}
+.soft-arena .ux-journey button{min-height:44px;font-size:13px}
+.soft-arena .ux-shell .ux-bottom-nav button span{font-size:13px;line-height:17px}
+.soft-arena .ux-shortcuts button>span{font-size:12px;line-height:18px;white-space:normal;min-height:18px}
+.soft-arena .ux-shortcuts button>b{font-size:15px;line-height:20px}
+.soft-arena .ux-lineup-strip button>b{font-size:13px;line-height:18px}.soft-arena .ux-lineup-strip button>small{font-size:12px;line-height:16px}
+.soft-arena .ux-club-pulse b{display:flex;align-items:baseline;justify-content:center;gap:2px;font-variant-numeric:tabular-nums;line-height:28px}
+.soft-arena .ux-club-pulse em{margin-right:4px;font-size:13px}
+.soft-arena .ux-club-pulse small{font-size:13px;line-height:18px}
+.soft-arena .ux-player-role,.soft-arena .ux-player-role small,.soft-arena .ux-player-art>small,.soft-arena .ux-card-action{font-size:12px;line-height:17px}
+.soft-arena .ux-player-copy>b{font-size:18px;line-height:24px}
+.soft-arena .ux-player-stats>span{align-items:flex-start;gap:4px}.soft-arena .ux-player-stats small{font-size:12px;line-height:17px;white-space:nowrap}.soft-arena .ux-player-stats strong{font-size:20px;line-height:24px;font-variant-numeric:tabular-nums}
+.soft-arena .ux-state{font-size:12px;line-height:17px;min-height:23px;padding:2px 6px;white-space:nowrap}
+.soft-arena .ux-xp{font-size:24px;line-height:28px}.soft-arena .ux-xp small{font-size:12px;margin-left:2px}
+.soft-arena .ux-shell .ux-player-card{min-height:174px}.soft-arena .ux-shell .ux-player-copy{min-width:0;gap:8px}
+.soft-arena .vb-lineup-top h2{font-size:22px;line-height:28px;letter-spacing:-.6px}.soft-arena .vb-lineup-top small{font-size:12px;line-height:16px;letter-spacing:.5px}
+.soft-arena .vb-team-values{padding:11px 0}
+.soft-arena .vb-team-values>span{flex-direction:column;align-items:center;justify-content:center;gap:4px;line-height:18px;font-size:12px;min-width:0}
+.soft-arena .vb-team-values b{display:flex;align-items:baseline;justify-content:center;font-size:22px;line-height:26px;min-height:26px;font-variant-numeric:tabular-nums}
+.soft-arena .vb-team-values b small{font-size:12px;margin-left:2px}
+.soft-arena .vb-team-values>span:last-child b{font-size:15px;line-height:26px}
+.soft-arena .vb-slot-role>b,.soft-arena .vb-slot-role>small,.soft-arena .vb-net>span{font-size:12px;line-height:16px}
+.soft-arena .vb-slot-role>b{min-width:29px}.soft-arena .vb-row-tag{font-size:12px;letter-spacing:2px;line-height:14px}
+.soft-arena .vb-player-name{font-size:16px;line-height:22px;letter-spacing:-.3px}
+.soft-arena .vb-player-state{font-size:12px;line-height:17px;margin:4px 0}
+.soft-arena .vb-card-energy{min-height:17px;align-items:center;padding-right:0;gap:4px}
+.soft-arena .vb-card-energy>small{font-family:inherit;font-size:12px;line-height:17px;font-variant-numeric:tabular-nums;min-width:23px;text-align:right}
+.soft-arena .vb-card-energy .ux-energy{min-width:10px;flex:1}.soft-arena .vb-swap-mark{display:none}
+.soft-arena .sim-shell.ux-shell .vb-court-card{min-height:154px;padding:7px 6px}
+.soft-arena .vb-lineup-court>footer,.soft-arena .vb-lineup-court>footer>b,.soft-arena .vb-lineup-court>footer>span{font-size:12px;line-height:18px}
+.soft-arena .vb-libero-copy>small,.soft-arena .vb-libero-stat>small,.soft-arena .vb-libero-change{font-size:12px;line-height:17px}
+.soft-arena .vb-libero-copy>b{font-size:17px;line-height:22px}.soft-arena .vb-libero-stat>b{font-size:22px;line-height:25px;font-variant-numeric:tabular-nums}
+.soft-arena .vb-bench-grid button>span>small,.soft-arena .vb-bench-grid button .ux-state{font-size:12px;line-height:17px}
+.soft-arena .vb-bench-grid button b{font-size:16px;line-height:22px}
+.soft-arena .vb-picker>header>button,.soft-arena #modal #closeGrowth{width:44px;height:44px;min-height:44px;line-height:1;padding:0;display:grid;place-items:center}
+.soft-arena .vb-picker>header{padding-right:64px;min-height:80px}
+.soft-arena .vb-candidate-title{align-items:center;min-height:25px}.soft-arena .vb-candidate-title>b{font-size:18px;line-height:24px}.soft-arena .vb-candidate-title>small{font-size:12px;line-height:17px}
+.soft-arena .vb-candidate-condition{align-items:center;gap:7px}.soft-arena .vb-candidate-condition>small{font-size:12px;line-height:17px;white-space:nowrap}
+.soft-arena .vb-candidate-stats{gap:5px}.soft-arena .vb-candidate-stats>span{grid-template-columns:minmax(0,1fr) auto;align-items:baseline;row-gap:4px;column-gap:3px;padding:6px 5px;min-width:0}
+.soft-arena .vb-candidate-stats small{font-size:12px;line-height:16px}.soft-arena .vb-candidate-stats b{font-size:20px;line-height:24px;font-variant-numeric:tabular-nums}.soft-arena .vb-candidate-stats em{font-family:inherit;font-size:12px;line-height:17px;font-style:normal;font-variant-numeric:tabular-nums;white-space:nowrap}
+.soft-arena .vb-candidate-portrait{width:60px}.soft-arena .vb-candidate-portrait>.ux-portrait{width:60px}
+.soft-arena .vb-picker-label{font-size:15px;line-height:20px}.soft-arena .vb-picker-label span{font-size:12px}
+.soft-arena .ux-growth-row>span:first-child>b{font-size:16px;line-height:22px}
+.soft-arena .ux-growth-row>strong{font-size:25px;line-height:29px;font-variant-numeric:tabular-nums;min-width:66px;justify-content:flex-end}
+.soft-arena .ux-growth-row>strong>small{font-size:13px;line-height:18px}
+.soft-arena .ux-growth-cost{min-width:58px;font-size:14px;line-height:19px;text-align:right}.soft-arena .ux-growth-cost small{font-size:12px;line-height:17px}
+.soft-arena .ux-profile-wallet b{font-variant-numeric:tabular-nums;line-height:29px}.soft-arena .ux-details summary{min-height:48px;line-height:20px;padding:14px}
+.soft-arena .ux-shell .ux-daily-presets button{min-height:138px;padding:14px 6px;gap:9px}
+.soft-arena .ux-daily-presets b{font-size:15px;line-height:21px}.soft-arena .ux-daily-presets small{font-size:12px;line-height:18px}
+.soft-arena .ux-fixtures small,.soft-arena .ux-fixture-day{font-size:13px;line-height:18px}.soft-arena .ux-fixtures section>div>b{font-size:17px;line-height:24px}
+.soft-arena .ux-shell .ux-fixtures button,.soft-arena .ux-recovery-list button{min-height:44px;font-size:14px}
+.soft-arena .vb-setting-rows small{font-size:13px;line-height:19px}.soft-arena .vb-sound-tests button,.soft-arena .vb-setting-links button{min-height:44px;font-size:14px}
+/* Numeric tables keep a common baseline at every viewport width. */
+.soft-arena .ux-fixture-day b,.soft-arena .ux-opponent-numbers b,.soft-arena .ux-big-stat,.soft-arena .match-stat-metric strong{font-variant-numeric:tabular-nums}
+@media(max-width:760px){
+ .soft-arena .ux-club-header{padding-top:8px;padding-bottom:8px}.soft-arena .ux-club-header h1{font-size:23px}
+ .soft-arena .ux-shell .ux-bottom-nav button span{font-size:12px;line-height:16px}
+ .soft-arena .ux-shell .ux-filter-row button{font-size:14px;padding:9px 11px}
+ .soft-arena .ux-shortcuts button>span{font-size:12px;line-height:18px}.soft-arena .ux-shortcuts button>b{font-size:14px}
+ .soft-arena .ux-lineup-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+ .soft-arena .ux-shell .ux-lineup-strip button{display:grid;grid-template-columns:40px minmax(0,1fr);grid-template-rows:22px 18px;align-items:center;text-align:left;padding:7px 6px;min-height:66px;column-gap:4px}
+ .soft-arena .ux-lineup-strip .ux-portrait{grid-column:1;grid-row:1/3;width:40px;height:48px}
+ .soft-arena .ux-lineup-strip b{grid-column:2;grid-row:1;font-size:13px;line-height:20px;white-space:nowrap;align-self:end}.soft-arena .ux-lineup-strip small{grid-column:2;grid-row:2;font-size:12px;line-height:17px;align-self:start}
+ .soft-arena .vb-court-row{padding-left:6px;padding-right:6px;gap:8px}.soft-arena .vb-row-tag{left:-10px}
+ .soft-arena .sim-shell.ux-shell .vb-court-card{min-height:151px;padding:6px 5px}.soft-arena .vb-court-portrait{height:64px;width:70px}.soft-arena .vb-player-state{font-size:12px}
+ .soft-arena .vb-bench-grid button{gap:7px;padding:8px 6px}.soft-arena .vb-bench-grid .ux-portrait{width:46px;height:65px}.soft-arena .vb-bench-grid button b{font-size:15px}
+ .soft-arena .vb-candidate-list>button{padding:11px 8px;gap:8px}.soft-arena .vb-candidate-main{gap:8px}.soft-arena .vb-candidate-title{flex-wrap:wrap;column-gap:6px;row-gap:2px}.soft-arena .vb-candidate-title>small{font-size:12px}
+ .soft-arena .vb-candidate-portrait,.soft-arena .vb-candidate-portrait>.ux-portrait{width:54px;height:82px}
+ .soft-arena .vb-candidate-stats{gap:4px}.soft-arena .vb-candidate-stats>span{padding:6px 4px}.soft-arena .vb-candidate-stats b{font-size:20px}.soft-arena .vb-candidate-stats em{font-size:12px}
+ .soft-arena #modal .ux-growth-row{gap:9px;padding:11px}.soft-arena .ux-growth-row>strong{min-width:62px}
+ .soft-arena #matchView .match-stat-panel{height:58px;flex-basis:58px;padding:4px 6px;gap:4px}
+ .soft-arena #matchView .match-stat-heading{display:grid;grid-template-columns:1fr;gap:0}
+ .soft-arena #matchView #openMatchStats{display:none}
+ .soft-arena #matchView .team-energy-button{font-size:12px!important;min-height:44px!important;padding:4px!important;line-height:17px;white-space:normal;min-width:54px;width:54px}
+ .soft-arena #matchView .match-stat-grid{min-width:0;gap:0}.soft-arena #matchView .match-stat-metric{min-height:44px;padding:0 2px;min-width:0;gap:2px;align-items:center;justify-content:center}
+ .soft-arena #matchView .match-stat-metric>span{font-size:0;line-height:17px;white-space:nowrap}
+ .soft-arena #matchView .match-stat-metric>span:after{content:attr(data-short);font-size:12px;line-height:17px;color:#597b8f}
+ .soft-arena #matchView .match-stat-metric strong{font-size:20px;line-height:23px}.soft-arena #matchView .match-stat-metric strong small{font-size:12px;line-height:17px}
+ .soft-arena #matchView .pattern-line{font-size:12px;line-height:18px;height:25px;padding:2px 6px}.soft-arena #matchView .pattern-line b,.soft-arena #matchView .pattern-line small{font-size:12px}
+ .soft-arena #matchView .call-window-heading,.soft-arena #matchView .call-window-heading span{font-size:14px;line-height:19px}
+ .soft-arena #matchView .touch-attack-grid .touch-tactic b{font-size:16px;line-height:20px}.soft-arena #matchView .touch-attack-grid .touch-tactic small{font-size:12px;line-height:16px}
+ .soft-arena #matchView .zone-board button{min-height:44px;font-size:23px;line-height:28px}
+ .soft-arena #matchView .touch-toolbar button,.soft-arena #matchView .desk-actions button{height:40px;min-height:40px;font-size:13px;line-height:18px}
+}
+@media(max-width:760px) and (min-height:601px){
+ .soft-arena:not(.manager-open)>header{height:52px;min-height:52px;flex-basis:52px;padding:4px 8px;gap:7px}
+ .soft-arena:not(.manager-open)>header .tab,.soft-arena:not(.manager-open)>header .header-tools button{min-height:44px;line-height:18px;font-size:12px;padding:6px 9px}
+ .soft-arena #matchView .command-panel{height:320px;flex-basis:320px;padding:8px 9px 10px}
+ .soft-arena #matchView .command-panel .hud-status{height:101px;min-height:101px;margin-bottom:7px}
+ .soft-arena #matchView .command-panel #coach{height:101px;grid-template-columns:42px minmax(0,1fr) 94px;gap:6px}
+ .soft-arena #matchView .command-panel #coach .coach-figure{width:42px;height:60px;align-self:center}
+ .soft-arena #matchView .command-panel #coach .coach-console{gap:6px;width:94px}
+ .soft-arena #matchView .command-panel #coach #coachSkill{width:94px;min-height:49px;padding:4px 3px}
+ .soft-arena #matchView .command-panel #coach #coachSelect{width:94px;min-height:44px;padding:4px 3px}
+ .soft-arena #matchView .command-panel #coach #coachSkill b,.soft-arena #matchView .command-panel #coach #coachSelect b{font-size:13px;line-height:17px;display:block}
+ .soft-arena #matchView .command-panel #coach #coachSkill small,.soft-arena #matchView .command-panel #coach #coachSelect small{font-size:12px;line-height:16px;margin:1px 0;display:block}
+ .soft-arena #matchView .command-panel #coach .coach-speech{min-height:64px;padding:6px 7px}
+ .soft-arena #matchView .command-panel #coach .coach-speech b{font-size:14px;line-height:20px;white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all}
+ .soft-arena #matchView .command-panel #coach .coach-speech span{font-size:12px;line-height:17px;white-space:normal;overflow:visible;text-overflow:clip}
+ .soft-arena #matchView .touch-command-console{grid-template-rows:20px 3px 25px minmax(0,1fr) 40px;gap:4px}
+ .soft-arena #matchView .touch-command-console .touch-tactic{min-height:44px}
+}
+@media(min-width:761px){.soft-arena .ux-shell .sim-page{padding:24px 28px 30px}.soft-arena .vb-court-card{max-width:none}.soft-arena .vb-candidate-stats>span{padding:7px 9px}.soft-arena .vb-candidate-portrait,.soft-arena .vb-candidate-portrait>.ux-portrait{width:76px;height:98px}.soft-arena #matchView .match-stat-metric>span{font-size:13px}}
+@media(max-width:760px) and (min-height:601px){
+ .soft-arena #matchView .command-panel{height:340px;flex-basis:340px;grid-template-rows:108px minmax(0,1fr);gap:8px}
+ .soft-arena #matchView .command-panel .hud-status{height:108px;min-height:108px;margin-bottom:0}
+ .soft-arena #matchView .command-panel #coach{height:108px;min-height:108px}
+ .soft-arena #matchView .command-panel #coach .coach-console{height:104px;min-height:104px;grid-template-rows:52px 44px;row-gap:8px}
+ .soft-arena #matchView .command-panel #coach #coachSkill{height:52px;min-height:52px;overflow:visible;justify-content:center}
+ .soft-arena #matchView .command-panel #coach #coachSelect{height:44px;min-height:44px;overflow:visible;justify-content:center}
+ .soft-arena #matchView .command-panel #coach .coach-message{height:auto;grid-template-rows:auto;align-self:center}
+ .soft-arena #matchView .command-panel #coach .coach-speech{height:auto;min-height:80px;max-height:none;overflow:visible}
+ .soft-arena #matchView .command-panel #coach .coach-speech b,.soft-arena #matchView .command-panel #coach .coach-speech span{max-height:none;display:block;-webkit-line-clamp:unset}
+}
+
+/* v64: preserve court space; skills sit beside each other instead of a tall stack. */
+@media(max-width:760px) and (min-height:601px){
+ .soft-arena:not(.manager-open)>header{height:44px;min-height:44px;flex-basis:44px;padding-block:0}
+ .soft-arena #matchView .scoreboard{height:48px;min-height:48px;flex-basis:48px;margin-block:2px}
+ .soft-arena #matchView .match-stat-panel{height:50px;flex-basis:50px;margin-block:3px;padding-block:2px}
+ .soft-arena #matchView .idle-console{grid-template-rows:20px 3px minmax(0,1fr) 40px;gap:4px}
+ .soft-arena #matchView .command-panel{height:288px;flex-basis:288px;grid-template-rows:64px minmax(0,1fr);gap:6px;padding:6px 9px 8px}
+ .soft-arena #matchView .command-panel .hud-status,.soft-arena #matchView .command-panel #coach{height:64px;min-height:64px}
+ .soft-arena #matchView .command-panel #coach{grid-template-columns:32px minmax(0,1fr) 146px;gap:5px}
+ .soft-arena #matchView .command-panel #coach .coach-figure{width:32px;height:52px}
+ .soft-arena #matchView .command-panel #coach .coach-console{width:146px;height:60px;min-height:60px;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:60px;gap:4px}
+ .soft-arena #matchView .command-panel #coach #coachSkill,.soft-arena #matchView .command-panel #coach #coachSelect{width:100%;height:60px;min-height:60px;padding:3px 2px}
+ .soft-arena #matchView .command-panel #coach #coachSkill b,.soft-arena #matchView .command-panel #coach #coachSelect b{font-size:12px;line-height:17px;white-space:normal;word-break:keep-all}
+ .soft-arena #matchView .command-panel #coach .coach-speech{min-height:60px;padding:4px 5px}
+ .soft-arena #matchView .command-panel #coach .coach-speech b{font-size:14px;line-height:18px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+ .soft-arena #matchView .command-panel #coach .coach-speech span{font-size:12px;line-height:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+/* Live decision feedback and compact courtside tools */
+.soft-arena #matchView .touch-toolbar>span{display:block!important;font-size:12px;color:#8a472f;font-weight:700}
+.soft-arena #matchView #autoOrder[hidden]{display:none!important}
+.soft-arena #matchView .command-panel.urgent #callTime{color:#a23820}
+.soft-arena #matchView .command-panel.urgent #callFill{background:#d14f2e}
+.soft-arena #matchView .read-caption,.soft-arena #matchView .lane-bars b{font-size:12px;color:#36566c}
+.soft-arena #matchView .read-meter{padding:5px}
+.soft-arena #matchView .lane-bars{gap:2px}
+@media(max-width:760px) and (orientation:portrait){
+ .soft-arena #matchView .scoreboard{padding-block:0;overflow:visible}
+ .soft-arena #matchView .scores strong{height:27px;font-size:24px;line-height:27px}
+ .soft-arena #matchView #setLabel{line-height:12px;margin:0;font-size:11px}
+ .soft-arena #matchView .score-center{gap:1px}
+ .soft-arena #matchView .idle-console{grid-template-rows:20px 3px minmax(0,1fr) 40px;gap:4px}
+ .soft-arena #matchView .tactics-desk{grid-template-columns:minmax(0,1fr) minmax(123px,36%);gap:7px}
+ .soft-arena #matchView .touch-toolbar{justify-content:space-between;align-items:center}
+ .soft-arena #matchView .touch-toolbar>span{order:-1}
+ .soft-arena #matchView .command-panel:has(.selected) .touch-toolbar>span{color:#36566c}
+ .soft-arena #matchView .touch-command-console{grid-template-rows:20px 4px 27px minmax(0,1fr) 36px;gap:4px}
+ .soft-arena #matchView .touch-toolbar button{min-height:36px;height:36px}
+ .soft-arena #matchView .pattern-line{height:27px}
+ .soft-arena #matchView .call-window-track{height:4px}
+ .soft-arena #matchView .command-panel #coach .coach-figure{width:40px;height:58px}
+ .soft-arena #matchView .command-panel #coach{grid-template-columns:40px minmax(0,1fr) 146px}
+}
+.soft-arena #matchView .scoreboard{width:calc(100% - 16px);box-sizing:border-box;align-self:center}
+@media(max-width:760px) and (orientation:portrait){
+ .soft-arena #matchView .scoreboard{width:calc(100% - 12px);margin-inline:6px;padding-inline:7px}
+ .soft-arena #matchView .team-name{gap:3px;font-size:13px;white-space:nowrap}
+ .soft-arena #matchView .zone-board button[aria-pressed=false]:not(:active){background:linear-gradient(#fffef4,#e6f0f4);border-color:#cedde1;border-bottom-color:#9bb5c4;color:#4c6b7e}
+}
+
+.soft-arena #matchView .touch-attack-grid .touch-tactic:disabled{background:#dce5eb;color:#526575;box-shadow:none;opacity:1;border-color:#c2d1db;text-shadow:none}
+.soft-arena #matchView .pattern-line span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.soft-arena #matchView .pattern-line b{white-space:nowrap}
+@media(min-height:670px){
+ .soft-arena #matchView .touch-attack-grid .touch-tactic small{display:block!important;line-height:1.1;margin-top:1px;font-size:11px}
+}

@@ -1,0 +1,28 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>배구독스 · 체험 집계</title>
+<style>
+body{background:#edf3f6;color:#213e55;font:16px/1.5 system-ui;margin:22px auto;padding:0 16px;max-width:560px;word-break:keep-all}
+h1{font-size:25px}textarea,section{padding:16px;border-radius:16px;background:white;border:1px solid #cbdae1;width:100%;box-sizing:border-box;color:inherit}
+textarea{font-size:16px}div{display:flex;justify-content:space-between;padding:12px 0;gap:8px;border-bottom:1px solid #dae5eb}
+b{color:#065c69;white-space:nowrap}p{font-size:14px}a{color:#154c67}
+</style>
+<h1>배구독스 · 체험 집계</h1>
+<p><a href="./?mode=test">체험판 열기</a> · 받은 코드를 붙여 넣으세요. 같은 브라우저에서 보낸 코드는 최신 기록 하나만 반영합니다. 새로고침하면 입력이 사라져요.</p>
+<textarea id="codes" rows="4" aria-label="테스터 결과 코드" placeholder="WD1-…"></textarea>
+<p id="count"></p><section id="stats" aria-live="polite"></section>
+<p>다음 날 접속은 다음 날 이후 다시 받은 코드로만 확인할 수 있어요. 미확인은 분모에서 제외합니다. 응답자 기준이며 전체 참여자의 전환율이나 실제 매출은 아닙니다.</p>
+<script>
+const codes=document.querySelector('#codes');
+function report(){
+ const entries=new Map();let total=0;
+ for(const [,id,seq,start,finish,grow,d1,answer] of codes.value.matchAll(/\bWD1-([0-9a-f]{8})-(\d+)-(\d+)-(\d+)-([01])-([012])-([0123])\b/g)){
+  if(+finish>+start)continue;
+  total++;
+  if(!entries.has(id)||entries.get(id).seq<=+seq)entries.set(id,{seq:+seq,start:+start,finish:+finish,grow:+grow,d1:+d1,answer:+answer});
+ }
+ const all=[...entries.values()],n=all.length,sum=fn=>all.filter(fn).length,started=sum(x=>x.start),finished=sum(x=>x.finish),answered=sum(x=>x.answer);
+ const row=(label,a,b=n)=>'<div>'+label+'<b>'+a+' / '+b+' · '+(b?Math.round(a/b*100)+'%':'—')+'</b></div>';
+ document.querySelector('#count').textContent='응답 기기 '+n+'대 · 중복 '+(total-n)+'건 제외';
+ document.querySelector('#stats').innerHTML=row('첫 경기 시작',started)+row('첫 경기 완주',finished,started)+row('완주 후 두 번째 경기 시작',sum(x=>x.finish&&x.start>=2),finished)+row('능력치 직접 강화',sum(x=>x.grow))+row('다음 날 재접속',sum(x=>x.d1===1),sum(x=>x.d1))+row('7경기 완주',sum(x=>x.finish>=7))+row('3,900원 구매 의향',sum(x=>x.answer===1),answered)+row('미정',sum(x=>x.answer===2),answered)+row('구매하지 않음',sum(x=>x.answer===3),answered);
+}
+codes.oninput=report;report();
+</script></html>

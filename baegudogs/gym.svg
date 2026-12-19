@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 342">
+<defs>
+ <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#b06541"/><stop offset=".24" stop-color="#ffca82"/><stop offset="1" stop-color="#da8045"/></linearGradient>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#86d7ea"/><stop offset=".75" stop-color="#fff4cb"/><stop offset="1" stop-color="#fff9ce"/></linearGradient>
+ <linearGradient id="ray" x2=".4" y2="1"><stop stop-color="#fffbca" stop-opacity=".46"/><stop offset="1" stop-color="#fff7b1" stop-opacity="0"/></linearGradient>
+ <pattern id="wall" width="7" height="8" patternUnits="userSpaceOnUse"><rect width="7" height="8" fill="#a66549"/><path d="M0 0v8" stroke="#723e37"/><path d="M1 0v8" stroke="#febb76" opacity=".4"/></pattern>
+ <pattern id="plank" width="94" height="32" patternUnits="userSpaceOnUse"><path d="M0 0h94M0 7h94M0 15h94M0 23h94M5 0v7m45 0v8m-31 0v8m60 0v9" stroke="#783b27" stroke-width=".65"/><path d="M0 1h94M0 16h94M0 24h94" stroke="#fff5cb"/><path d="M0 8h94v6H0z" fill="#ffdb8b"/></pattern>
+ <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5V0h5" fill="none" stroke="#23384c" stroke-width="1.1"/></pattern>
+ <g id="pane"><rect width="72" height="60" rx="1" fill="url(#sky)" stroke="#484550" stroke-width="4"/><path d="M0 51l10-9 7 4 12-8 10 5 8-2 12 5 13-6v20H0Z" fill="#81aca2"/><path d="M0 56l18-4 15 3 22-4 9 2 8-6v13H0Z" fill="#578682"/><path d="M18 0v60M36 0v60M54 0v60M0 20h72M0 40h72" stroke="#73635a" stroke-width="1.8"/><path d="M0 60h72" stroke="#f0b873" stroke-width="3"/></g>
+ <g id="pad"><rect width="34" height="32" rx="2" fill="#266462" stroke="#1e4347"/><path d="M2 30V2h30" fill="none" stroke="#56978a"/></g>
+</defs>
+<path fill="url(#wall)" d="M0 0h400v142H0z"/>
+<path d="M0 0h400v38H0z" fill="#3a3741"/>
+<path d="M0 34L60 0l70 34 70-34 70 34 70-34 60 34M0 32h400" fill="none" stroke="#73503f" stroke-width="8"/>
+<path d="M0 37h400M0 105h400" stroke="#ffce83" stroke-width="3"/>
+<use href="#pane" x="-11" y="40"/><use href="#pane" x="72" y="40"/><use href="#pane" x="256" y="40"/><use href="#pane" x="339" y="40"/>
+<path d="M0 107h400v34H0" fill="#604441"/>
+<g transform="translate(0 108)"><use href="#pad"/><use href="#pad" x="34"/><use href="#pad" x="68"/><use href="#pad" x="102"/><use href="#pad" x="136"/><use href="#pad" x="230"/><use href="#pad" x="264"/><use href="#pad" x="298"/><use href="#pad" x="332"/><use href="#pad" x="366"/></g>
+<path d="M150 34h100v72l-50 23-50-23Z" fill="#0b3846" stroke="#db9e50" stroke-width="3"/>
+<path d="M155 37v66l45 21 45-21V37" fill="none" stroke="#ffd778"/>
+<text x="200" y="79" fill="#ffdb85" font-family="Georgia,serif" font-weight="bold" font-size="49" text-anchor="middle">B</text>
+<text x="200" y="92" fill="white" font-family="sans-serif" font-weight="bold" font-size="10" text-anchor="middle">BAEGUDOGS</text>
+<path d="M0 140h400v202H0z" fill="url(#wood)"/>
+<path d="M0 140h400v202H0z" fill="url(#plank)" opacity=".29"/>
+<path d="M0 141h400v201h-20L313 153H87L20 342H0Z" fill="#198b89" opacity=".78"/>
+<path d="M20 342L87 153H313l67 189M0 220H400M0 328H400" stroke="#fff5d5" fill="none" stroke-width="2.5"/>
+<path d="M0 42H130L315 310 95 231Z M0 85l128 175-110-12Z M256 45h42l102 145v47Z" fill="url(#ray)"/>
+<path d="M0 215l213 33-90 13L0 241zM0 171l133 26-36 5L0 186z" fill="#fffac3" opacity=".27"/>
+<rect x="20" y="92" width="360" height="34" fill="url(#mesh)" opacity=".84"/>
+<path d="M20 136h360M20 100h360" stroke="#fffbea" stroke-width="3"/>
+<path d="M15 148V91M385 148V91" stroke="#133c54" stroke-width="10"/>
+<path d="M13 145V92M383 145V92" stroke="#397e92" stroke-width="5"/>
+<path d="M20 100V73M380 100V73" stroke="white" stroke-width="2"/>
+<path d="M20 100V73M380 100V73" stroke="#ec5439" stroke-width="2" stroke-dasharray="5 5"/>
+</svg>

@@ -1,0 +1,28 @@
+#matchView #controls{position:relative;isolation:isolate}
+#matchView .rush-card{
+ --ink:#522500;--edge:#ffe791;--shade:#b03c0c;--deep:#602344;
+ position:absolute;inset:0;z-index:7;pointer-events:auto;overflow:hidden;isolation:isolate;
+ border:2px solid var(--edge);border-radius:16px;display:flex;align-items:center;justify-content:center;
+ background:repeating-linear-gradient(-58deg,transparent 0 14px,#ffffff08 15px 18px),linear-gradient(120deg,var(--deep),var(--shade) 47%,var(--deep));
+ box-shadow:inset 0 -5px #0002;container-type:size;
+ animation:rushOpen .16s ease-out both
+}
+#matchView .rush-card.ice{--ink:#163957;--edge:#aefaff;--shade:#007aa7;--deep:#142951}
+#matchView .rush-card.rose{--ink:#6a1431;--edge:#ffdf8c;--shade:#c22860;--deep:#461858}
+.rush-card:before,.rush-card:after{content:'';position:absolute;inset:-60%;pointer-events:none;z-index:-1}
+.rush-card:before{background:repeating-conic-gradient(from 4deg at 40% 50%,transparent 0 8deg,#fff2 8.5deg 10deg);animation:rushSun 1.2s ease-out both}
+.rush-card:after{background:linear-gradient(115deg,transparent 43%,#fff5 50%,transparent 57%);animation:rushGlint .53s ease-out both;z-index:1}
+.rush-player{height:100%;width:38%;position:relative;background:radial-gradient(ellipse at center,var(--edge),transparent 69%)}
+#matchView .rush-card .rush-player img{display:block;position:absolute;inset:0;width:100%;height:105%;object-fit:contain;filter:drop-shadow(2px 3px 0 var(--ink))}
+.rush-copy{min-width:48%;padding:4px;display:grid;justify-items:start;gap:clamp(2px,4cqh,9px)}
+#matchView .rush-copy span{font:italic 900 clamp(10px,9cqh,15px)/1 Arial;color:var(--edge);letter-spacing:1px}
+#matchView .rush-copy strong{font-size:22px;font-size:min(9cqw,22cqh,44px);line-height:1.2;font-weight:1000;letter-spacing:-.06em;color:white;text-shadow:2px 3px var(--ink);transform:skew(-8deg)}
+#matchView .rush-copy b{font-size:13px;font-size:min(4.6cqw,13cqh,22px);line-height:1.4;color:var(--ink);background:var(--edge);padding:1px 10px;border-radius:5px 1px 8px 1px}
+#matchView .command-panel .touch-attack-grid button.rush-route:not(.selected){
+ background:linear-gradient(140deg,#b32163,#81296a);color:white;border-color:#ffbe67;box-shadow:inset 0 0 0 1px #ffdf98,0 2px 4px #bc376657
+}
+#matchView .rush-route:not(.selected) :is(small,b){color:white}
+@keyframes rushOpen{from{clip-path:polygon(0 0,10% 0,0 100%,0 100%)}to{clip-path:polygon(0 0,112% 0,100% 100%,0 100%)}}
+@keyframes rushSun{to{transform:rotate(12deg)}}
+@keyframes rushGlint{from{transform:translateX(-43%)}to{transform:translateX(43%)}}
+@media(prefers-reduced-motion:reduce){#matchView .rush-card,.rush-card:before,.rush-card:after{animation:none}.rush-card:after{display:none}}

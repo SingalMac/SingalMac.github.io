@@ -1,0 +1,21 @@
+#serial105[open]{position:fixed;inset:0;margin:auto;width:100vw;max-width:none;height:100dvh;max-height:none;padding:0;border:0;border-radius:0;background:#131d26;color:#fff;display:grid;grid-template-rows:auto minmax(0,1fr) auto;overflow:hidden;font-family:system-ui,sans-serif;word-break:keep-all;text-align:left;letter-spacing:-.03em}
+#serial105 *{box-sizing:border-box}
+#serial105 button{border:none;box-shadow:none;background:transparent;color:inherit;font:inherit;font-weight:750;min-height:42px;padding:6px 12px;width:auto;margin:0;cursor:pointer}
+.rail105,.foot105{display:flex;align-items:center;justify-content:space-between;font-size:14px;width:min(100%,540px);margin:auto;position:relative;padding:4px 10px}
+.rail105{padding-top:max(4px,env(safe-area-inset-top))}.rail105 b{color:#8deacf;padding-left:8px}.rail105 i{height:3px;background:#70dfc6;position:absolute;left:0;bottom:0}.foot105{padding-bottom:max(4px,env(safe-area-inset-bottom))}.foot105 span{font-size:12px;color:#bfccd4}
+.paper105{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.strip105{margin:auto;max-width:540px;background:#fffaf0;color:#14191d;padding:1px 0 38px}
+#serial105 h2{font-size:clamp(24px,6vw,33px);margin:25px 5% 20px;letter-spacing:-.055em;color:#192632;line-height:1.18}
+.frame105{margin:0 auto 38px;width:min(92%,58dvh);position:relative}
+.frame105:nth-child(3n){width:min(81%,53dvh);margin-left:6%}
+.frame105:nth-child(4n){margin-right:3%}
+.frame105>div{aspect-ratio:1;border:3px solid #14191d;background-origin:content-box;background-clip:content-box;background-repeat:no-repeat}
+#serial105 p,#serial105 aside{font-size:17px;line-height:1.53;position:relative;white-space:pre-line;font-weight:600;color:#151e27}
+#serial105 .bubble105{margin:-9% 3% 0 9%;border:2px solid;border-radius:26px;padding:12px 18px;background:white;box-shadow:3px 4px #14191d}
+.bubble105 b{display:block;color:#146859;font-size:13px;margin-bottom:3px}
+#serial105 .caption105{margin:-5% 7% 0 -2%;padding:11px 14px;background:#fff;border:2px solid}
+#serial105 aside{display:block;margin:18px 4%;padding:0;background:none;max-width:none;width:auto;font-size:16px}
+.tail105{padding:8px 6%;text-align:center;display:grid;gap:12px}
+#serial105 .tail105 button{border:2px solid #152431;border-radius:8px;padding:12px}
+#serial105 .tail105 .play105{background:#152431;color:#9dffe3;font-size:18px}
+@media(max-height:500px){.frame105,.frame105:nth-child(3n){width:85%;margin:auto auto 25px;display:grid;grid-template-columns:43% 57%;align-items:center}#serial105 .frame105 p{margin:0 0 0 -6px;font-size:14px}.frame105 aside{grid-column:1/-1}}

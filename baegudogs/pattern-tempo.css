@@ -1,0 +1,20 @@
+/* A compact historical record; no next-play prediction or extra observation beat. */
+#matchView .touch-command-console{grid-template-rows:18px 3px 22px minmax(0,1fr) 24px;gap:4px;min-height:0}
+#matchView .pattern-line{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:0;height:22px;width:100%;margin:0;padding:2px 7px;background:#e4ebd7;color:#294737;border:1px solid #a1b49a;border-radius:4px;box-shadow:none;font-size:11px;line-height:16px;text-align:left;white-space:nowrap}
+#matchView .pattern-line small{font-size:10px;color:#52644c;font-weight:400}
+#matchView .pattern-line b{font-size:11px;font-variant-numeric:tabular-nums;letter-spacing:0}
+#matchView .command-panel .touch-attack-grid{height:100%;min-height:0;grid-template-rows:repeat(2,minmax(0,1fr))}
+#matchView .command-panel .touch-block-grid{height:100%;min-height:0}
+#matchView .command-panel .touch-tactic{height:100%;min-height:0;padding:3px}
+#matchView .command-panel .touch-attack-grid .touch-tactic b{font-size:14px;line-height:16px}
+#matchView .command-panel .touch-attack-grid .touch-tactic small{font-size:10px;line-height:11px;margin-top:1px}
+#matchView .touch-toolbar button{height:24px;min-height:0}
+#matchView .lane-bars b{font-size:10px;white-space:nowrap}
+#matchView .lane-bars i{min-height:0;max-height:calc(100% - 18px)}
+dialog:has(.pattern-note){background:#f8efd9;color:#294737;border:1px solid #9eaa8a;border-radius:12px;max-width:calc(100vw - 24px);box-sizing:border-box}
+.pattern-note h2,.pattern-note h3{color:#294737;line-height:1.5}.pattern-note h2{font-size:22px}.pattern-note h3{font-size:15px;margin-top:22px}
+.pattern-note p{color:#45583e;font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.pattern-note .pattern-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pattern-note .pattern-counts>span{display:flex;flex-direction:column;gap:5px;text-align:center;padding:12px 4px;background:#e3e9d4;border:1px solid #adb998;border-radius:7px;color:#42583f;font-size:13px}
+.pattern-note .pattern-counts b{font-size:23px;color:#294737}.pattern-note .pattern-counts small{font-size:11px;color:#52644c}
+@media(max-width:370px){#matchView .pattern-line{padding-inline:4px;font-size:10px}#matchView .pattern-line b{font-size:10px}}

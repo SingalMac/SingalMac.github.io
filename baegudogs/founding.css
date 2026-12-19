@@ -1,0 +1,23 @@
+.soft-arena button.depot-ticket{display:grid;gap:7px;width:100%;height:auto;padding:10px 12px;margin:3px 0 12px;color:#fff;background:linear-gradient(116deg,#172f48,#254c68);border:1px solid #91b2c8;box-shadow:0 3px 0 #142f45;border-radius:13px;text-align:left;line-height:1.35}
+.soft-arena .depot-ticket>span{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:3px}
+.soft-arena .depot-ticket b{color:white;font-size:14px}
+.soft-arena .depot-ticket em,.soft-arena .depot-ticket small{font-size:12px;color:#ffdb8b;font-style:normal}
+.soft-arena .depot-ticket small:first-child{color:#ecf8ff}
+.soft-arena .depot-ticket .depot-stops{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.depot-stops i{border-radius:6px;background:#40627a;text-align:center;color:#fff;font:bold 13px/24px sans-serif}
+.depot-stops i.here{color:#593712;background:#ffdc88;box-shadow:0 2px #b58242}
+.depot-stops i.pass{color:#154347;background:#a6edde}
+.depot-stops i.miss{color:#682b2c;background:#ffbbb1}
+.soft-arena .depot-rates,.soft-arena .depot-result,.soft-arena .depot-link{display:block;background:#fff;border:1px solid #b1cbd6;border-radius:14px;padding:14px;color:#24405a;margin:12px 0;font-size:14px;text-align:left;line-height:1.5;word-break:keep-all}
+.soft-arena .depot-link{width:100%;font-weight:800;text-decoration:none}
+.depot-rates>div{display:grid;grid-template-columns:39px 1fr auto;gap:4px;padding:7px 0;border-bottom:1px dashed #bfd1df}
+.depot-rates>div.earned{background:#ffebbb;color:#65441e}
+.soft-arena .depot-rates small{display:block;margin-top:8px;font-size:12px;color:#47647a}
+.depot-story header{background:radial-gradient(circle at 88% 32%,#fff8da 0 11px,transparent 12px),linear-gradient(160deg,#142741,#375a78 80%,#be7463);border-radius:14px;padding:22px 14px 18px}
+#modal .depot-story header small{color:#ffdb86;font-weight:bold}
+#modal .depot-story header h2{color:white;font-size:21px;margin:8px 0 0}
+#modal .depot-story p,#modal .depot-result p{font-size:15px;color:#28435d;line-height:1.6;word-break:keep-all;margin:12px 0}
+#modal .depot-result.signed{background:linear-gradient(140deg,#fff6d9,#ffdb8c);border:2px solid #dea350}
+#modal .depot-result h3{font-size:19px;color:#1d3853;margin:4px 0}
+#modal .depot-result small{color:#39546c}
+#modal .depot-result b{color:#713f11}

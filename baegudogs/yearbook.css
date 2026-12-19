@@ -1,0 +1,40 @@
+#finalScore ol{display:flex;flex-wrap:wrap;gap:4px;justify-content:center;padding:0}
+#finalScore ol li{display:grid;min-width:0;padding:3px 6px;font-size:13px}
+body.soft-arena button.book-open,#modal button.book-open{width:100%;margin:6px 0 10px;background:#143952;color:#9af5d9;border:0;border-radius:12px;font-weight:800;font-size:14px;padding:12px;min-height:44px}
+#modal:has(.wd-book){width:min(96vw,820px);max-width:96vw}
+#modal .wd-book,#modal .wd-story{color:#17384b;word-break:keep-all;text-align:left;min-width:0}
+#modal :is(.wd-book,.wd-story) h2{font-size:22px;margin:6px 0;color:#163b4d;outline:none}
+#modal .wd-book p{font-size:13px;line-height:1.5;color:#446074;margin:7px 0}
+.wd-tabs{display:flex;gap:4px;margin-bottom:6px}
+#modal .wd-tabs button,#modal .wd-book th button{flex:1;min-height:36px;padding:5px 2px;font-size:13px;font-weight:750;background:#e2edf0;border:0;border-radius:8px;white-space:nowrap;color:#294660;box-shadow:none}
+#modal .wd-book button[aria-pressed=true]{background:#105d59;color:#fff}
+.wd-scroll{max-height:46dvh;overflow:auto;border:1px solid #cfdfdf;border-radius:10px}
+#modal .wd-book table{width:100%;border-collapse:separate;border-spacing:0;text-align:center;font-variant-numeric:tabular-nums;font-size:14px;color:#1e4157}
+.wd-book tr>*{padding:5px;background:white;border-bottom:1px solid #d8e5ea;min-width:54px;white-space:nowrap}
+.wd-book th button{width:100%}
+.wd-book tr>*:first-child{position:sticky;left:0;min-width:76px;background:#eff6f6;z-index:1}
+.wd-book thead th{position:sticky;top:0;z-index:2;background:white}
+.wd-book thead tr th:first-child{z-index:3}
+.wd-book th small{display:block;font-size:11px;color:#587182}
+.wd-book td.lead{font-weight:900;background:#e1f8ee;color:#045948}
+#modal .wd-story .depot-art{aspect-ratio:1.95}
+#modal .wd-story small{color:#14655b;font-size:13px;font-weight:800}
+#modal .wd-story p{white-space:pre-line;font-size:16px;line-height:1.8;color:#1b3749;margin:14px 0 20px}
+#modal .wd-story :is(button,select){width:100%;min-height:42px;margin:3px 0;border:0;border-radius:11px;padding:8px}
+#modal .wd-story .primary{background:#104d51;color:#fff}
+#modal:has(.wd-story) #closeModal{display:none}
+#modal .wd-story :is(#wdSkip,#wdBack,#wdArchive){background:#e2edf0!important;color:#16374d!important;-webkit-text-fill-color:#16374d!important;text-shadow:none}
+body.soft-arena #matchView .command-panel #coach{grid-template-columns:46px minmax(0,1fr)!important;gap:8px!important}
+body.soft-arena #matchView .command-panel #coach .coach-message{grid-column:2/-1!important;min-width:0;width:100%!important}
+body.soft-arena #matchView .command-panel #coach.called .coach-speech{background:#fff0bf!important;border-color:#cb8c19!important}
+body.soft-arena #matchView .command-panel #coach.called #coachEvent{color:#764007!important;font-weight:900}
+#modal .blossom{display:block;padding:12px;background:#ebf7f4;border:1px solid #baded4;border-radius:14px;color:#123f44;text-align:left;line-height:1.5}
+#modal .blossom summary{cursor:pointer;color:#085753;font-weight:800;font-size:14px;padding-top:8px}
+#modal .blossom small{display:block;line-height:1.55;font-size:13px;color:#335558}
+#modal .blossom .path84{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;border-bottom:1px solid #cce4df;padding:6px 0}
+#modal .blossom .path84 span{color:#146962;font-variant-numeric:tabular-nums}
+@media(max-width:520px) and (max-height:825px){
+body .sim-shell.ux-shell .vb-lineup-court .vb-court-card{min-height:110px!important;height:116px!important;padding:4px!important;gap:1px!important}
+body .sim-shell.ux-shell .vb-lineup-court .vb-court-portrait{height:52px!important;min-height:0!important}
+body .sim-shell.ux-shell .vb-lineup-top{display:none}
+}

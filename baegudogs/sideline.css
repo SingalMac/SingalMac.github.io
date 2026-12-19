@@ -1,0 +1,55 @@
+body.soft-arena,body.soft-arena :is(button,select,input,dialog){font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.025em;word-break:keep-all}
+body.soft-arena #matchView .scoreboard{background:linear-gradient(108deg,#104854,#122b43 48%,#233455)!important;border:0!important;border-radius:13px!important;box-shadow:0 3px 0 #091d3040!important;color:white!important;padding-inline:9px!important;align-items:center!important}
+body.soft-arena #matchView .scoreboard .scores strong{background:transparent!important;box-shadow:none!important;border:none!important;display:grid;place-items:center;line-height:1!important;padding:0!important;min-width:30px}
+body.soft-arena #matchView #usScore{color:#76ffce!important}
+body.soft-arena #matchView #themScore{color:#ffcf95!important}
+body.soft-arena #matchView #setLabel{white-space:nowrap;line-height:15px!important;color:#eef9ff!important;font-size:12px!important;letter-spacing:0}
+body.soft-arena #matchView .arena-top{display:flex!important;justify-content:flex-start!important;align-items:center!important;gap:4px!important;inset:6px 6px auto!important;width:auto!important}
+body.soft-arena #matchView .arena-top :is(button,#moraleHUD){display:inline-flex!important;position:static!important;align-items:center;justify-content:center;pointer-events:auto;flex:none;min-width:0!important;min-height:30px!important;height:30px!important;width:auto!important;border-radius:9px!important;padding:0 7px!important;background:#102e46f5!important;color:white!important;font-size:12px!important;line-height:1.15!important;border:1px solid #ffffff42!important;box-shadow:none!important;white-space:nowrap}
+body.soft-arena #matchView .arena-top #speedBtn{margin-left:auto!important}
+body.soft-arena #matchView .arena-top :is(#benchRead,#paceChoice[aria-pressed=true]){color:#092e32!important;background:#87f3d3!important}
+body.soft-arena #matchView .arena-top #serveLabel{display:none!important}
+body.soft-arena #matchView .command-panel{background:#eff6f5!important;border-top:2px solid #abc9cc!important}
+body.soft-arena #matchView .command-panel #coach .coach-speech{background:white!important;border:1px solid #c4d7db!important;border-radius:10px!important;box-shadow:0 2px #c4d7db!important;align-items:flex-start;line-height:1.3}
+body.soft-arena #matchView .command-panel #coach #coachLine{color:#142f46!important;word-break:keep-all!important}
+body.soft-arena #matchView .command-panel #coach #coachEvent{color:#436273!important}
+body.soft-arena #matchView .command-panel #coach :is(#coachSkill,#coachSelect){border-radius:10px!important;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:1px;line-height:1.2;box-shadow:0 2px #22445944!important}
+body.soft-arena #matchView .command-panel #coach :is(#coachSkill,#coachSelect) :is(b,small){padding:0!important;margin:0!important;white-space:nowrap!important}
+body.soft-arena #matchView .command-panel .call-window-heading{display:flex;align-items:center;justify-content:space-between;color:#173851!important;font-size:14px!important;line-height:18px!important}
+body.soft-arena #matchView .command-panel .zone-board.serving{background:#165762!important;border:none!important;padding:4px!important;border-radius:12px!important;box-shadow:none!important}
+body.soft-arena #matchView .command-panel .zone-board.serving button{display:flex!important;align-items:center;justify-content:center;gap:6px!important;background:#ecfffa!important;color:#124453!important;border:0!important;border-radius:8px!important;box-shadow:none!important;font-size:21px!important;line-height:1!important}
+body.soft-arena #matchView .zone-board.serving button:after{content:'후위';font-size:12px;color:#35656a}
+body.soft-arena #matchView .zone-board.serving button:nth-child(n+4){background:#fff0d8!important}
+body.soft-arena #matchView .zone-board.serving button:nth-child(n+4):after{content:'전위';color:#834515}
+body.soft-arena #matchView .zone-board.serving .board-net{display:none}
+body.soft-arena #matchView #controls .touch-tactic{border-radius:10px!important;display:flex!important;flex-direction:column;justify-content:center;align-items:center;box-shadow:inset 0 -2px #17394e21!important}
+body.soft-arena #matchView #controls .touch-tactic.selected{background:#163c54!important;color:#fff!important;border:2px solid #24d5ae!important}
+body.soft-arena #matchView #controls .touch-tactic.selected small{color:#aaffdc!important}
+body.soft-arena #matchView #controls .touch-tactic :is(b,small){white-space:nowrap;max-width:100%;text-align:center}
+body.soft-arena #matchView .lane-bars>div b{display:flex!important;flex-direction:column;align-items:center;white-space:normal!important;word-spacing:40px;font-size:12px!important;line-height:15px!important;text-align:center;width:100%!important;left:0!important;transform:none!important;bottom:1px!important;background:#eff8fbde;border-radius:5px}
+body.soft-arena #matchView .read-meter{min-width:0}
+body.soft-arena #matchView .read-caption{font-size:12px!important;white-space:nowrap;text-align:center}
+body.soft-arena #modal #modalBody .pattern-note{padding:4px;color:#17364b;line-height:1.55}
+body.soft-arena #modal #modalBody .pattern-note p{font-size:14px;line-height:1.55;color:#385569;margin:9px 0}
+.rally-book h2{margin:0 0 10px;color:#103b49}
+.rally-book h3,.pattern-note h3{font-size:15px;margin:16px 0 8px}
+.rally-rates{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.rally-rates div{display:grid;gap:4px;padding:10px;border-radius:12px;background:#103d49;color:#fff;font-size:14px}
+.rally-rates div+div{background:#233552}
+.rally-rates strong{color:#79f6d0;font-size:24px;line-height:1.2}
+.rally-rates small{font-size:12px;color:#fff}
+.run-chart{display:flex;gap:3px;flex-wrap:wrap}
+.run-chart span{background:#ffe2cf;color:#81391d;padding:5px;font-size:12px;border-radius:6px}
+.run-chart .won{background:#b0f5df;color:#0a4944}
+.route-row{display:grid;grid-template-columns:100px 1fr 46px;gap:8px;align-items:center;font-size:14px}
+.route-row meter{width:100%}
+.route-row b{text-align:right}
+body.soft-arena #teamView :is(.ux-section-label,.ux-club-header,.ux-bottom-nav button,.ux-shortcuts button){height:auto;line-height:1.35;align-items:center}
+body.soft-arena #teamView button{word-break:keep-all;line-height:1.3}
+@media(max-width:380px){body.soft-arena #matchView .arena-top :is(button,#moraleHUD){padding:0 4px!important;font-size:11px!important}}
+@media(max-width:340px){body.soft-arena #matchView .arena-top #moraleHUD{display:none!important}}
+#modal:has(.rally-book) #closeModal{position:sticky;bottom:0;z-index:2;background:#183d51;color:white;min-height:44px}
+#modal .rally-book h2:focus{outline:none}
+body.soft-arena #matchView .scoreboard .scores strong.score-pop{animation:point-lift .24s ease-out}
+@keyframes point-lift{50%{transform:translateY(-2px) scale(1.08)}}
+body.soft-arena #matchView .touch-block-grid .touch-tactic small{display:block!important;font-size:12px!important;line-height:16px!important}
