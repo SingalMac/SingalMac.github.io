@@ -1,0 +1,58 @@
+/* A chalk diamond below the playing surface. */
+#gameRoot .duel-hand-table{background:linear-gradient(162deg,#fcfaf2bb,#dfedf3ee),repeating-linear-gradient(90deg,#c3dae3 0 1px,transparent 1px 12px);border-color:#fefdf6}
+#gameRoot .selection-tray>button{border:1px dashed #7c99ae;background:#e5eef4;color:#415c71;border-radius:9px;font-weight:800;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#gameRoot .selection-tray>button.filled{background:#143e57;color:#fff6d0;border:1px solid #537a8c;box-shadow:inset 0 -3px #09273d}
+#gameRoot .selection-tray>button.filled:last-child{background:#3e4568}
+#gameRoot #playBtn:enabled{background:linear-gradient(#ffdf85,#ffb847);color:#302114;border:1px solid #e69d43;box-shadow:0 3px 0 #995325,inset 0 2px #fff6bd;font-weight:950}
+#gameRoot .duel-hand-slot.is-selected .duel-card{outline:3px solid #ffb736;outline-offset:-2px;box-shadow:0 5px 14px #894e173d}
+.hand-flight{position:fixed!important;margin:0!important;z-index:999;pointer-events:none;overflow:hidden;box-shadow:0 14px 26px #03213b66}
+#gameRoot .duel-card[data-grade]:not([data-grade="0"]) .duel-art{position:relative;isolation:isolate}
+#gameRoot .duel-card[data-grade]:not([data-grade="0"]) .duel-art:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,var(--shine) 46%,#fff 49%,transparent 57%) 100% 0/350% 100%;opacity:.34;mix-blend-mode:screen}
+#gameRoot #matchupReveal,#gameRoot #roulette{
+ --turf:#184f48;--shade:#081e2c;--accent:#ffe19b;
+ background:radial-gradient(ellipse at center,transparent 0%,#00142248 57%,#021321b8 100%),var(--h2-diamond) center center/auto 105% no-repeat,repeating-linear-gradient(110deg,#ffffff03 0 34px,#00000008 34px 68px),linear-gradient(155deg,var(--turf),var(--shade));
+ color:white;box-shadow:inset 0 0 0 1px #bfe1d32b,inset 0 0 42px #00122488
+}
+#gameRoot [data-pressure=high] :is(#matchupReveal,#roulette){--turf:#62353e;--shade:#110f24;box-shadow:inset 0 0 52px #090613}
+#gameRoot [data-pressure=risp] :is(#matchupReveal,#roulette){--turf:#1b5264;--shade:#0b1836}
+#gameRoot #matchupReveal[data-trend=up]{--accent:#78ffca}
+#gameRoot #matchupReveal[data-trend=down]{--accent:#ffa69b}
+#gameRoot #matchupReveal .live-heading{padding-inline:6px;color:#fff6d3;font-weight:800;letter-spacing:.02em}
+#gameRoot #matchupReveal .live-team>small{color:var(--rim);font-weight:900;letter-spacing:.1em}
+#gameRoot #matchupReveal .live-cards .duel-card{box-shadow:0 4px 0 #03112099,0 7px 13px #020d1c66}
+#gameRoot #matchupReveal .live-chances{width:100%;max-width:540px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:3px;background:linear-gradient(100deg,#102538fa,#061528,#142e40f5);border:1px solid #a6daca66;border-radius:10px;padding:4px 10px;box-shadow:inset 0 2px #bde1ff16,0 3px 9px #03162788;line-height:1.1}
+#gameRoot #matchupReveal.dealt .live-chances{display:flex;justify-content:center}
+.faceoff{font:bold italic clamp(22px,5vw,32px)/1 sans-serif;color:#ffdf89;text-shadow:0 3px #814022;letter-spacing:.06em}
+#gameRoot #matchupReveal .live-odometer>strong{font:900 clamp(24px,6.5vw,35px)/1.08 system-ui;color:var(--accent);min-width:0;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+#gameRoot #matchupReveal .live-odometer>small{font-size:11px;color:#ddf0ff}
+#gameRoot #matchupReveal .live-odometer>span{font-size:10px;letter-spacing:-.02em;color:#bdd1dc}
+.play-source{min-width:0;text-align:left;display:grid;gap:4px}
+.play-source small{font-size:10px;letter-spacing:.04em;color:#bdd1dc}
+.play-source b{font-size:clamp(11px,3.1vw,15px);color:#fff;word-break:keep-all;line-height:1.18;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.play-delta{font:900 clamp(12px,3.3vw,18px)/1.2 system-ui;letter-spacing:-.03em;color:var(--accent);text-align:right}
+#gameRoot #matchupReveal[data-link=on] .live-chances{border-color:#ffdc80;box-shadow:0 0 13px #ffb52666,inset 0 1px #fff6c3}
+#matchupReveal[data-link=on] .play-source small{color:#ffdc80;font-weight:900}
+#matchupReveal[data-link=on] [data-player="0"] .duel-card{outline:2px solid #ffdc80}
+#gameRoot .hero-play.result-homer .result-picture{width:100%;left:0;top:0;transform:none;mask-image:linear-gradient(black 66%,transparent)}
+#gameRoot .hero-play.result-homer .result-picture img{width:100%;height:100%;object-fit:cover;object-position:50% 44%}
+@media(prefers-reduced-motion:no-preference){
+#gameRoot .duel-hand-pick:active{transform:translateY(-7px) rotate(-2deg)}
+#gameRoot .selection-tray .filled{animation:catchPick .24s .17s}
+#gameRoot .duel-card[data-grade]:not([data-grade="0"]) .duel-art:after{animation:foilRun 4s infinite}
+#matchupReveal .play-delta,#matchupReveal .play-source b{animation:changeSign .21s var(--beat) both}
+#matchupReveal:not([data-trend=even]) #liveChance{animation:popOdds .25s var(--beat) both}
+#matchupReveal[data-trend=down] #liveChance{animation-name:cutOdds}
+#matchupReveal[data-link=on] [data-player="0"] .live-cards{animation:chainHit .32s ease-out}
+#matchupReveal.dealt .faceoff{animation:stamp .26s both}
+[data-pressure=high] #matchupReveal.dealt .faceoff{animation:pulseCount .42s both}
+#gameRoot .hero-play.result-homer .result-picture img{animation:sunFlight 1.15s ease-out both}
+}
+@keyframes foilRun{0%,64%{background-position:100% 0}100%{background-position:0 0}}
+@keyframes catchPick{50%{transform:scale(1.045);filter:brightness(1.4)}}
+@keyframes changeSign{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@keyframes popOdds{42%{transform:scale(1.13) translateY(-2px);text-shadow:0 0 14px #3bffab88}}
+@keyframes cutOdds{40%{transform:scale(.91) translateY(3px);text-shadow:0 0 14px #ff746288}}
+@keyframes chainHit{40%{transform:scale(1.05);filter:brightness(1.22)}}
+@keyframes stamp{from{transform:scale(1.6);opacity:0}70%{transform:scale(.94)}to{transform:none;opacity:1}}
+@keyframes pulseCount{0%,44%,100%{transform:scale(1)}22%,66%{transform:scale(1.12);color:#ff9c69}}
+@keyframes sunFlight{from{transform:scale(1.22);filter:brightness(1.5)}to{transform:none}}

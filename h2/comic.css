@@ -1,0 +1,28 @@
+#book92{padding:0;width:min(100vw,580px);max-width:100vw;height:100dvh;max-height:100dvh;border:0;border-radius:0;margin:auto;background:#fffdf5;color:#162936;text-align:left;overflow:hidden;box-shadow:0 0 80px #0006}
+#book92[open]{display:flex;flex-direction:column}
+#book92::backdrop{background:#081622e8}
+#book92 header{display:flex;align-items:center;justify-content:space-between;background:#112736;color:white;padding:calc(9px + env(safe-area-inset-top)) 16px 9px;font-size:14px;letter-spacing:-.3px}
+#book92 button,#setup .cover92,#neBody .read92{border:none;border-radius:6px;background:#ffda74;color:#192b38;font-weight:900;padding:10px 14px;font-size:14px;cursor:pointer;min-height:38px;box-shadow:none}
+#neBody .read92{width:100%;background:#163953;color:#fff3c9;flex:none;margin-bottom:6px}
+#book92 main{display:block;flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:30px 4% 60px;outline:none;word-break:keep-all;color:#162936}
+#book92 small{color:#b34429;font-weight:900;margin-left:4%;font-size:14px}
+#book92 h2{margin:6px 4% 22px;font:900 clamp(25px,7vw,38px)/1.2 serif;letter-spacing:-1.4px;color:#15283b;text-align:left}
+#book92 aside{padding:10px;background:#ede9da;margin:12px 0;font-weight:700;font-size:14px}
+#book92 section{display:block;padding:0;margin:0 0 32px;background:none;border:none}
+#book92 .cut92{position:relative;aspect-ratio:1.5;background-size:300% 300%;outline:3px solid #19242e;outline-offset:-2px;box-shadow:0 3px 0 #152b3920}
+#book92 section:nth-of-type(3n+2){width:88%;margin-left:auto;margin-bottom:42px}
+#book92 q{position:absolute;bottom:-12px;right:3%;max-width:88%;font:800 clamp(15px,4.3vw,20px)/1.45 sans-serif;padding:9px 16px;color:#131d26;background:#fff;border:2px solid #13202c;border-radius:24px;box-shadow:2px 3px #162936;quotes:none}
+#book92 section:nth-of-type(even) q{right:auto;left:-5%}
+#book92 p{margin:24px 4% 0;font:600 clamp(16px,4.2vw,19px)/1.72 serif;letter-spacing:-.3px;color:inherit;text-align:left}
+#book92 footer{padding:22px 18px;background:#102b40;color:white;font-size:18px;text-align:center;border-top:5px solid #eea855}
+#book92 footer p{margin:10px 0 20px;font:600 15px/1.6 sans-serif;text-align:center}
+#book92 #go92{width:100%;min-height:48px;font-size:17px}
+#book92 select{display:block;width:100%;font:700 15px sans-serif;padding:11px;color:#172b40;background:#f2eddf;border:1px solid #d5cebe;border-radius:6px;margin:0 0 20px}
+#book92 main{height:auto;max-width:none;width:100%;box-sizing:border-box;position:static}
+#book92 section{position:relative}
+#book92[data-last=yes] section:last-of-type{width:100%;margin:40px 0 32px}
+#book92[data-last=yes] section:last-of-type:after{content:"여섯 시 십 분　·　끝";display:block;text-align:right;font:800 14px serif;letter-spacing:2px;margin:28px 5% 12px;color:#82512e}
+#book92 section:is([data-ink="54"],[data-ink="57"],[data-ink="36"],[data-ink="44"]){width:108%;margin-inline:-4%}
+#book92 section:is([data-ink="54"],[data-ink="57"],[data-ink="36"],[data-ink="44"]) p{margin-inline:8%}
+#book92 section[data-ink="53"]{margin-top:65px}
+#book92 section[data-ink="53"]:before{content:"졸업식　/　방송실";display:block;margin:0 0 14px;font:800 14px sans-serif;letter-spacing:2px;color:#aa4529}

@@ -1,0 +1,120 @@
+/* Summer ballpark */
+:root{--park:var(--h2-park);--night:#091e35;--gold:#ffd478;--ice:#8ef2f1}
+html body{background:linear-gradient(#06203d99,#07182aed),var(--park) center/cover fixed}
+#gameRoot.duel-game{background:linear-gradient(163deg,#18446a,#0a213b 46%,#08182b);box-shadow:0 0 80px #041323aa;gap:5px;padding:5px 9px max(8px,env(safe-area-inset-bottom));color:white;isolation:isolate}
+#gameRoot .duel-brand{color:#ffedbe;font:italic 1000 clamp(17px,4.8vw,24px)/1 system-ui;letter-spacing:-.055em;text-shadow:0 2px #864532;transform:skew(-5deg);border-left:5px solid #ffad42;padding-left:7px}
+#gameRoot .duel-brand b{color:#9dd9ef;font:800 8px/1.2 system-ui;letter-spacing:.25em;display:block;text-shadow:none}
+#gameRoot :is(.header-tools button,#tempoBtn,#speedBtn,#exitPracticeBtn){background:#102943;color:#d2e8f7;border:1px solid #426581;border-radius:7px;box-shadow:0 2px #031529;min-height:30px;padding:4px 9px;font-size:12px}
+#gameRoot .duel-score{background:radial-gradient(#ffffff0a .9px,transparent 1px) 0 0/4px 4px,linear-gradient(104deg,#442637,#0b213a 36%,#051627 66%,#114758);border-radius:9px;box-shadow:inset 0 1px #7491ae,0 3px 0 #051221;border:1px solid #476280;border-bottom:2px solid #bd9963}
+#gameRoot #score{font:900 clamp(23px,3.1vh,30px)/1 monospace;color:var(--gold);text-shadow:0 0 9px #ffbd4255}
+#gameRoot .stamina-bar{height:5px;border-radius:2px;background:#0008}
+#gameRoot #ourMeter{background:#66e6cc}
+#gameRoot #theirMeter{background:#ff9884}
+#gameRoot .turn-controls{margin:1px 0;gap:5px}
+#gameRoot #baseBtn,#gameRoot #boostBtn{border-radius:6px;box-shadow:0 2px #051221}
+#gameRoot[data-screen=choose] .duel-hand-table{padding:0;gap:5px;background:none;color:white;border:0;box-shadow:none;border-radius:0}
+.infield{order:-1;position:relative;display:flex;align-items:flex-end;justify-content:center;flex:1 1 30%;min-height:66px;border-radius:10px 10px 0 0;overflow:hidden;isolation:isolate;background:linear-gradient(transparent 50%,#091e3577 84%,#091e35),var(--park) center 53%/100% 100%;box-shadow:inset 0 1px 1px #fff7}
+#gameRoot .selection-tray{width:min(71%,386px);height:64%;min-height:51px;max-height:117px;margin-bottom:6px;gap:clamp(18px,6vw,46px);align-items:stretch}
+#gameRoot .selection-tray>button{position:relative;height:100%;padding:0 5px 6px;display:flex;align-items:flex-end;justify-content:center;font-size:clamp(11px,2.9vw,14px);color:white;background:#06183199;border:1.5px dashed #ffffffbf;border-radius:8px;isolation:isolate;text-shadow:0 2px 3px #01192b;box-shadow:0 4px 6px #04203d66;white-space:normal;line-height:1.12}
+#gameRoot .selection-tray>button:before{content:'+';position:absolute;inset:0 0 19px;display:grid;place-items:center;font:300 24px/1 system-ui}
+#gameRoot .selection-tray>button[data-focus=true]{border-color:var(--gold);color:#ffe099;box-shadow:inset 0 0 15px #ffbc3644,0 0 0 2px #492f2640}
+#gameRoot .selection-tray>button.filled{border:2px solid #ffdf8a;color:white}
+#gameRoot .selection-tray>button.filled:before{content:'';inset:0;background:linear-gradient(transparent 35%,#061426fa),var(--face) center 36%/cover;z-index:-1}
+#gameRoot.in-practice .infield{display:none}
+#gameRoot[data-screen=choose] .hand-toolbar{background:var(--night);padding:2px 7px 5px;font-size:clamp(11px,2.8vw,14px);border-bottom:1px solid #365577}
+#gameRoot .hand-toolbar #scouting,#gameRoot #choice b{color:#ffdc90!important}
+#gameRoot .hand-toolbar #drawNotice,#gameRoot #choice p{color:#c8dfed!important}
+#gameRoot .hand-toolbar #drawNotice.warning{color:#ff9d8b!important}
+#gameRoot .pool-tabs>button{border:1px solid #375571;background:#102945;color:#b8d2e6;border-radius:6px;box-shadow:none}
+#gameRoot .pool-tabs>button.active{color:#092f4c;background:linear-gradient(110deg,#7deadc,#e8ffff);border:1px solid #aefff8;box-shadow:0 3px #238e92}
+#gameRoot .pool-tabs>button.active b{color:#174154;background:#0001}
+#gameRoot[data-screen=choose] #hand{--size:clamp(136px,min(38vw,20dvh),178px);flex:1.7 1 47%;gap:6px;padding:24px 9px 19px;scrollbar-width:thin;scrollbar-color:#6c9cb6 #112c46;align-items:center;justify-content:safe center;touch-action:pan-x;overscroll-behavior-x:contain;background:radial-gradient(ellipse,#1d5475,transparent 72%)}
+#gameRoot[data-screen=choose] #hand .duel-hand-slot{flex:0 0 var(--size);width:var(--size);min-width:var(--size);height:min(100%,310px);transform-origin:center 90%;transform:translateY(calc(var(--drop)*1.3px - var(--pull,0px))) rotate(calc(var(--arc)*1.6deg));transition:transform .18s ease;z-index:1}
+#gameRoot[data-screen=choose] #hand .duel-hand-slot:is(.is-selected,.pulling,:focus-within){transform:translateY(calc(-9px - var(--pull,0px))) scale(1.035);z-index:3}
+#gameRoot #hand .duel-hand-slot.pulling{--pull:10px;transition:none}
+#gameRoot #hand .duel-card{border-radius:10px;box-shadow:inset 0 0 0 1px #fff9,0 4px #081223,0 7px 11px #0007}
+#gameRoot #hand .duel-card[data-grade="0"]:not(.recovery-card){border:2px solid #adc9dd;background:linear-gradient(120deg,#315b79,#f3f8ff 30%,#81accb 78%,#29516d)}
+#gameRoot #hand .duel-card[data-grade="0"].attack-face{background:linear-gradient(120deg,#aa543d,#fff6db 30%,#f4a679 78%,#ad5131);border-color:#f4c8a2}
+#gameRoot #hand .duel-card[data-grade="0"] h3{background:#0c2945;color:#fff9e7}
+#gameRoot #hand .duel-card[data-grade="0"] .duel-card-top{color:#112e46;text-shadow:0 1px #fffa}
+#gameRoot #hand .duel-zoom{border:1px solid #fff9;background:#09253ee8}
+#gameRoot #choice{border:0;border-left:3px solid #ffb453;border-radius:2px;background:#112c46;box-shadow:none;text-align:left}
+#gameRoot :is(#playBtn,#nextBtn){border-radius:8px;font-weight:900;letter-spacing:.03em}
+#gameRoot #playBtn:disabled{background:#193651;color:#adc9dd;opacity:1;box-shadow:inset 0 1px #406483;border:0}
+#gameRoot #playBtn:enabled,#gameRoot #nextBtn{background:linear-gradient(115deg,transparent 50%,#fff4 50% 54%,transparent 54% 55%,#fff3 55% 56%,transparent 56%),linear-gradient(#ffdf81,#ffac36);border:1px solid #ffe497;color:#38210b;box-shadow:0 3px #a4521c,inset 0 2px #fff4b3}
+#gameRoot #battleBoard{background:linear-gradient(#03172e90,#051931db),var(--park) center/cover;border:1px solid #456788;border-radius:10px}
+#gameRoot #matchupReveal,#gameRoot #roulette{background:linear-gradient(#051a3199,var(--shade) 130%),var(--park) center/cover}
+#gameRoot #matchupReveal .live-chances{position:relative;background:linear-gradient(112deg,#142c42,#071b2d,#10344b);border:1px solid #9ebac4;border-radius:7px}
+#gameRoot #matchupReveal .live-heading{color:white;text-shadow:0 1px 3px #021528}
+#gameRoot #matchupReveal .card-back{background:radial-gradient(circle,transparent 24%,#ffd98488 24.5%,transparent 25%),repeating-linear-gradient(45deg,#ffffff08 0 1px,transparent 1px 6px),linear-gradient(145deg,#21476a,#0a1e37);border-color:var(--rim,#edcc85)}
+#gameRoot #roulette .roulette-heading{color:#fff2cb;display:flex;align-items:center;justify-content:center;gap:8px;text-shadow:0 2px #05233c}
+.inning-chip{background:#081a2e;color:var(--gold);border:1px solid #ab976b;font:bold 12px/1.2 monospace;padding:5px 7px;border-radius:4px;white-space:nowrap}
+#gameRoot #roulette .roulette-wheel{border-color:#ffe5a5;box-shadow:0 0 0 3px #9e6835,0 7px 0 #572e1b,0 12px 27px #0008}
+#gameRoot #roulette .roulette-hub{background:radial-gradient(#194565,#07192d);color:#fff6cd;border:2px solid #ffe0a5}
+#gameRoot #roulette .roulette-legend span{background:#061932e0;color:#f5fdff;border:1px solid #84acbf77}
+#gameRoot #roulette>small{color:white}
+#setup #selectedClub,.lc-board{background:linear-gradient(115deg,#081a3260,#04203acd),var(--park) center/cover;border:1px solid #67a4ae;box-shadow:inset 0 1px #fffb,0 3px #07273c}
+#setup #selectedClub .spotlight-copy :is(h3,p,b,small){color:white;text-shadow:0 2px 4px #041623}
+#setup #selectedClub .spotlight-ball{display:none}
+#setup.team-select,#neighborhood{border:2px solid #ffe4ac;border-radius:15px;box-shadow:0 10px 40px #06183188}
+#setup::backdrop,#neighborhood::backdrop{background:linear-gradient(#06203d66,#07182ac9),var(--park) center/cover}
+#neighborhood .ne-header{background:#092844;color:white;border-bottom:2px solid #ffc66f}
+#neighborhood .ne-header :is(small,b){color:#ffecbb}
+#neighborhood .ne-actions .primary,#setup #startBtn.primary{background:linear-gradient(#ffe396,#ffb444);color:#172537;border:1px solid #ffe7aa;box-shadow:0 3px #a8632d}
+@media(hover:hover){
+ #gameRoot[data-screen=choose] #hand .duel-hand-slot:hover{transform:translateY(-10px) scale(1.035);z-index:4}
+}
+@media(min-width:700px){
+ #gameRoot[data-screen=choose] #hand{--size:clamp(134px,min(16vw,18.5dvh),173px)}
+ #gameRoot .infield{background-size:cover,100% 145%;background-position:center,center 45%}
+ #gameRoot[data-screen=choose] .duel-hand-table{gap:7px}
+ #gameRoot #choice{text-align:center}
+}
+@media(max-width:410px){
+ #gameRoot.duel-game{padding-inline:5px}
+ #gameRoot :is(.header-tools button,#tempoBtn,#speedBtn,#exitPracticeBtn,#boostBtn,#baseBtn){font-size:11px;padding-inline:6px}
+}
+@media(max-height:740px){
+ #gameRoot[data-screen=choose] #hand{padding:14px 6px 13px;--size:135px}
+ #gameRoot[data-screen=choose] .duel-hand-table{gap:4px}
+ #gameRoot[data-screen=choose] #hand .duel-hand-slot{--drop:0!important}
+ #gameRoot .selection-tray{margin-bottom:2px;height:77%}
+ #gameRoot #choice{height:37px;min-height:37px}
+}
+@media(max-height:640px){
+ #gameRoot[data-screen=choose] .infield{max-height:48px;min-height:40px}
+ #gameRoot .selection-tray{height:100%;min-height:0;width:90%}
+ #gameRoot .selection-tray>button{align-items:center;padding:2px}
+ #gameRoot .selection-tray>button:not(.filled):before{display:none}
+ #gameRoot[data-screen=choose]{overflow-y:auto}
+ #gameRoot[data-screen=choose] .duel-hand-table{min-height:386px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #gameRoot #matchupReveal.live-step-1 .live-chances:after{content:'';position:absolute;inset:-14px -5px;pointer-events:none;background:linear-gradient(105deg,transparent 8%,#ffb02a,#fffaaf 48%,white 50%,#9affff 52%,#228fff,transparent 92%);clip-path:polygon(0 42%,44% 44%,35% 13%,49% 41%,51% 0,52% 44%,69% 18%,57% 46%,100% 50%,57% 55%,68% 81%,53% 57%,51% 100%,48% 59%,32% 89%,43% 56%,0 56%);animation:batContact .29s .26s both}
+ #gameRoot #roulette.roulette-wheel-stop .roulette-hub{animation:platePop .29s both}
+ #gameRoot:has(.roulette-wheel-stop:not([hidden])) #score{animation:scoreLight .38s}
+ #gameRoot #hand .duel-card[data-grade="3"] .duel-art:after,#neBody .lc-card[data-grade="3"] .portrait:after{background:linear-gradient(114deg,transparent 18%,#63fff761,#ff87df77,#ffe28188,transparent 62%);animation:foilRun 3.4s infinite;pointer-events:none}
+}
+@keyframes batContact{0%{opacity:0;transform:scale(.08)}25%{opacity:.95}100%{opacity:0;transform:scale(1.15)}}
+@keyframes platePop{50%{filter:brightness(1.8);box-shadow:0 0 36px #ffd263}}
+@keyframes scoreLight{50%{color:white;text-shadow:0 0 17px #fff499}}
+#gameRoot .selection-tray>button.filled:before{background-position:center,center 14%}
+#gameRoot #matchupReveal .raster-art{background:linear-gradient(#062b51aa,#0d2334a8),var(--park) center/cover}
+#gameRoot #matchupReveal .raster-art img{object-fit:cover;object-position:center 22%}
+@media(min-width:900px){
+ #gameRoot[data-screen=choose] #hand{--size:min(calc((100% - 39px)/6),17.5dvh);padding-inline:13px}
+ #gameRoot[data-screen=choose] #hand .duel-hand-slot{height:min(100%,276px)}
+}
+@media(max-width:699px){
+ #gameRoot[data-screen=choose] #hand{min-height:211px;--size:clamp(137px,39vw,165px);padding-inline:14px}
+ #gameRoot .infield{background-size:cover,cover;background-position:center,center 49%}
+ #gameRoot[data-screen=choose] .duel-hand-table{min-height:398px}
+ #gameRoot[data-screen=choose]{overflow-y:auto}
+ #gameRoot[data-screen=choose] #choice{min-height:40px;height:40px}
+ #gameRoot .selection-tray>button.filled:before{background-position:center,center 12%}
+ #gameRoot #hand .duel-card-top>span{font-size:10px}
+}
+@media(max-height:740px){
+ #gameRoot[data-screen=choose] #hand .card-cue,#gameRoot[data-screen=choose] #hand .duel-effect{font-size:11px;line-height:1.2;min-height:46px;padding:3px}
+ #gameRoot[data-screen=choose] #hand .duel-card h3{min-height:23px;font-size:12px;padding:3px}
+}
